@@ -1,0 +1,4268 @@
+[
+  {
+    "doc_id": 1,
+    "doc_text": "Eça de Queirós Cartas de Inglaterra AFEGANISTÃO",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "AFEGANISTÃO",
+        "label": "GPE",
+        "start_offset": 36,
+        "end_offset": 47
+      }
+    ]
+  },
+  {
+    "doc_id": 2,
+    "doc_text": "E IRLANDA",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "IRLANDA",
+        "label": "GPE",
+        "start_offset": 2,
+        "end_offset": 9
+      }
+    ]
+  },
+  {
+    "doc_id": 3,
+    "doc_text": "Os Ingleses estão experimentando , no seu atribulado império da Índia , a verdade desse humorístico lugar-comum do século XVIII : A história é uma velhota que se repete sem cessar .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Os Ingleses",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 11
+      },
+      {
+        "entity_id": 2,
+        "text": "império",
+        "label": "ORG",
+        "start_offset": 53,
+        "end_offset": 60
+      },
+      {
+        "entity_id": 3,
+        "text": "Índia",
+        "label": "GPE",
+        "start_offset": 64,
+        "end_offset": 69
+      },
+      {
+        "entity_id": 4,
+        "text": "século XVIII",
+        "label": "DATE",
+        "start_offset": 115,
+        "end_offset": 127
+      }
+    ]
+  },
+  {
+    "doc_id": 4,
+    "doc_text": "O fado ou a Providência , ou a entidade qualquer que lá de cima dirige os episódios da campanha do Afeganistão , em 1847 , está fazendo simplesmente uma cópia servil , revelando assim uma imaginação exausta .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a Providência",
+        "label": "ORG",
+        "start_offset": 10,
+        "end_offset": 23
+      },
+      {
+        "entity_id": 2,
+        "text": "Afeganistão",
+        "label": "LOC",
+        "start_offset": 99,
+        "end_offset": 110
+      },
+      {
+        "entity_id": 3,
+        "text": "1847",
+        "label": "DATE",
+        "start_offset": 116,
+        "end_offset": 120
+      }
+    ]
+  },
+  {
+    "doc_id": 5,
+    "doc_text": "Em 1847 , os Ingleses por uma razão de estado , uma necessidade de fronteiras científicas , a segurança do império , uma barreira ao domínio russo da Ásia ... e outras coisas vagas que os políticos da Índia rosnam sombriamente retorcendo os bigodes invadem o Afeganistão , e aí vão aniquilando tribos seculares , desmantelando vilas , assolando searas e vinhas : apossam-se , por fim , da santa cidade de Cabul ; sacodem do serralho um velho emir apavorado ; colocam lá outro de raça mais submissa , que já trazem preparado nas bagagens , com escravas e tapetes ;",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "1847",
+        "label": "DATE",
+        "start_offset": 3,
+        "end_offset": 7
+      },
+      {
+        "entity_id": 2,
+        "text": "os Ingleses",
+        "label": "PERSON",
+        "start_offset": 10,
+        "end_offset": 21
+      },
+      {
+        "entity_id": 3,
+        "text": "império",
+        "label": "ORG",
+        "start_offset": 107,
+        "end_offset": 114
+      },
+      {
+        "entity_id": 4,
+        "text": "Ásia",
+        "label": "GPE",
+        "start_offset": 150,
+        "end_offset": 154
+      },
+      {
+        "entity_id": 5,
+        "text": "os políticos",
+        "label": "PERSON",
+        "start_offset": 185,
+        "end_offset": 197
+      },
+      {
+        "entity_id": 6,
+        "text": "Índia",
+        "label": "GPE",
+        "start_offset": 201,
+        "end_offset": 206
+      },
+      {
+        "entity_id": 7,
+        "text": "Afeganistão",
+        "label": "GPE",
+        "start_offset": 259,
+        "end_offset": 270
+      },
+      {
+        "entity_id": 8,
+        "text": "cidade de Cabul",
+        "label": "GPE",
+        "start_offset": 395,
+        "end_offset": 410
+      }
+    ]
+  },
+  {
+    "doc_id": 6,
+    "doc_text": "e logo que os correspondentes dos jornais têm telegrafado a vitória , o exército , acampado à beira dos arroios e nos vergéis de Cabul , desaperta o correame e fuma o cachimbo da paz ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "o exército",
+        "label": "ORG",
+        "start_offset": 70,
+        "end_offset": 80
+      },
+      {
+        "entity_id": 2,
+        "text": "Cabul",
+        "label": "GPE",
+        "start_offset": 129,
+        "end_offset": 134
+      }
+    ]
+  },
+  {
+    "doc_id": 7,
+    "doc_text": "Assim é exatamente em 1880 .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "1880",
+        "label": "DATE",
+        "start_offset": 22,
+        "end_offset": 26
+      }
+    ]
+  },
+  {
+    "doc_id": 8,
+    "doc_text": "No nosso tempo , precisamente em 1847 , chefes enérgicos , messias indígenas , vão percorrendo o território , e com grandes nomes de pátria , de religião , pregam a guerra santa : as tribos reúnem-se , as famílias feudais correm com os seus troços de cavalaria , príncipes rivais juntam-se no ódio hereditário contra o estrangeiro , o homem vermelho , e em pouco tempo é todo um rebrilhar de fogos de acampamento nos altos das serranias , dominando os desfiladeiros que são o caminho , a entrada da Índia ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "1847",
+        "label": "DATE",
+        "start_offset": 33,
+        "end_offset": 37
+      },
+      {
+        "entity_id": 2,
+        "text": "chefes enérgicos",
+        "label": "PERSON",
+        "start_offset": 40,
+        "end_offset": 56
+      },
+      {
+        "entity_id": 3,
+        "text": "messias indígenas",
+        "label": "PERSON",
+        "start_offset": 59,
+        "end_offset": 76
+      },
+      {
+        "entity_id": 4,
+        "text": "as tribos",
+        "label": "PERSON",
+        "start_offset": 180,
+        "end_offset": 189
+      },
+      {
+        "entity_id": 5,
+        "text": "as famílias feudais",
+        "label": "PERSON",
+        "start_offset": 202,
+        "end_offset": 221
+      },
+      {
+        "entity_id": 6,
+        "text": "príncipes rivais",
+        "label": "PERSON",
+        "start_offset": 263,
+        "end_offset": 279
+      },
+      {
+        "entity_id": 7,
+        "text": "o estrangeiro",
+        "label": "PERSON",
+        "start_offset": 317,
+        "end_offset": 330
+      },
+      {
+        "entity_id": 8,
+        "text": "o homem vermelho",
+        "label": "PERSON",
+        "start_offset": 333,
+        "end_offset": 349
+      },
+      {
+        "entity_id": 9,
+        "text": "Índia",
+        "label": "GPE",
+        "start_offset": 499,
+        "end_offset": 504
+      }
+    ]
+  },
+  {
+    "doc_id": 9,
+    "doc_text": "E quando por ali aparecer , enfim , o grosso do exército inglês , à volta de Cabul , atravancado de artilharia , escoando-se espessamente por entre as gargantas das serras , no leito seco das torrentes , com as suas longas caravanas de camelos , aquela massa bárbara rola-lhe em cima e aniquila-o .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "exército inglês",
+        "label": "ORG",
+        "start_offset": 48,
+        "end_offset": 63
+      },
+      {
+        "entity_id": 2,
+        "text": "Cabul",
+        "label": "GPE",
+        "start_offset": 77,
+        "end_offset": 82
+      },
+      {
+        "entity_id": 3,
+        "text": "as gargantas das serras",
+        "label": "LOC",
+        "start_offset": 148,
+        "end_offset": 171
+      },
+      {
+        "entity_id": 4,
+        "text": "leito seco das torrentes",
+        "label": "LOC",
+        "start_offset": 177,
+        "end_offset": 201
+      }
+    ]
+  },
+  {
+    "doc_id": 10,
+    "doc_text": "Foi assim em 1847 , é assim em 1880 .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "1847",
+        "label": "DATE",
+        "start_offset": 13,
+        "end_offset": 17
+      },
+      {
+        "entity_id": 2,
+        "text": "1880",
+        "label": "DATE",
+        "start_offset": 31,
+        "end_offset": 35
+      }
+    ]
+  },
+  {
+    "doc_id": 11,
+    "doc_text": "Então os restos debandados do exército refugiam-se em alguma das cidades da fronteira , que ora é Gasnat ora Candaar : os Afegãs , correm , põem o cerco , cerco lento , cerco de vagares orientais : o general sitiado , que nessas guerras asiáticas pode sempre comunicar , telegrafa para o vice-rei da Índia , reclamando com furor reforços e chá e açúcar !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "os restos debandados do exército",
+        "label": "PERSON",
+        "start_offset": 6,
+        "end_offset": 38
+      },
+      {
+        "entity_id": 2,
+        "text": "cidades da fronteira",
+        "label": "LOC",
+        "start_offset": 65,
+        "end_offset": 85
+      },
+      {
+        "entity_id": 3,
+        "text": "Gasnat",
+        "label": "GPE",
+        "start_offset": 98,
+        "end_offset": 104
+      },
+      {
+        "entity_id": 4,
+        "text": "Candaar",
+        "label": "GPE",
+        "start_offset": 109,
+        "end_offset": 116
+      },
+      {
+        "entity_id": 5,
+        "text": "os Afegãs",
+        "label": "PERSON",
+        "start_offset": 119,
+        "end_offset": 128
+      },
+      {
+        "entity_id": 6,
+        "text": "o vice-rei",
+        "label": "PERSON",
+        "start_offset": 286,
+        "end_offset": 296
+      },
+      {
+        "entity_id": 7,
+        "text": "Índia",
+        "label": "GPE",
+        "start_offset": 300,
+        "end_offset": 305
+      }
+    ]
+  },
+  {
+    "doc_id": 12,
+    "doc_text": "foi o general Roberts que soltou há dias este grito de gulodice britânica ; o Inglês , sem chá , bate-se frouxamente . )",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "general Roberts",
+        "label": "PERSON",
+        "start_offset": 6,
+        "end_offset": 21
+      },
+      {
+        "entity_id": 2,
+        "text": "o Inglês",
+        "label": "PERSON",
+        "start_offset": 76,
+        "end_offset": 84
+      }
+    ]
+  },
+  {
+    "doc_id": 13,
+    "doc_text": "Então o governo da Índia , gastando milhões de libras como quem gasta água , manda a toda a pressa fardos disformes de chá reparador , brancas colinas de açúcar e dez ou quinze mil homens .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "o governo da Índia",
+        "label": "ORG",
+        "start_offset": 6,
+        "end_offset": 24
+      }
+    ]
+  },
+  {
+    "doc_id": 14,
+    "doc_text": "De Inglaterra partem esses negros e monstruosos transportes de 1 guerra , arcas de Noé a vapor , levando acampamentos , rebanhos de cavalos , parques de artilharia , toda uma invasão temerosa ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 3,
+        "end_offset": 13
+      }
+    ]
+  },
+  {
+    "doc_id": 15,
+    "doc_text": "Foi assim em 47 , assim é em 1880.",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "47",
+        "label": "DATE",
+        "start_offset": 13,
+        "end_offset": 15
+      },
+      {
+        "entity_id": 2,
+        "text": "1880",
+        "label": "DATE",
+        "start_offset": 29,
+        "end_offset": 33
+      }
+    ]
+  },
+  {
+    "doc_id": 16,
+    "doc_text": "Esta hoste desembarca no Indostão , junta-se a outras colunas de tropa hindu e é dirigida dia e noite sobre a fronteira em expressos a quarenta milhas por hora ;",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Indostão",
+        "label": "GPE",
+        "start_offset": 25,
+        "end_offset": 33
+      }
+    ]
+  },
+  {
+    "doc_id": 17,
+    "doc_text": "Uma manhã avista-se Candaar ou Gasnat e num momento é aniquilado , disperso no pó da planície , o pobre exército afegã com as suas cimitarras de melodrama e as suas veneráveis colubrinas de modelo das que outrora fizeram fogo em Diu .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Candaar",
+        "label": "GPE",
+        "start_offset": 20,
+        "end_offset": 27
+      },
+      {
+        "entity_id": 2,
+        "text": "Gasnat",
+        "label": "GPE",
+        "start_offset": 31,
+        "end_offset": 37
+      },
+      {
+        "entity_id": 3,
+        "text": "planície",
+        "label": "LOC",
+        "start_offset": 85,
+        "end_offset": 93
+      },
+      {
+        "entity_id": 4,
+        "text": "exército afegã",
+        "label": "ORG",
+        "start_offset": 104,
+        "end_offset": 118
+      },
+      {
+        "entity_id": 5,
+        "text": "Diu",
+        "label": "GPE",
+        "start_offset": 229,
+        "end_offset": 232
+      }
+    ]
+  },
+  {
+    "doc_id": 18,
+    "doc_text": "Gasnat está livre !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Gasnat",
+        "label": "GPE",
+        "start_offset": 0,
+        "end_offset": 6
+      }
+    ]
+  },
+  {
+    "doc_id": 19,
+    "doc_text": "Candaar está livre !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Candaar",
+        "label": "GPE",
+        "start_offset": 0,
+        "end_offset": 7
+      }
+    ]
+  },
+  {
+    "doc_id": 20,
+    "doc_text": "Faz-se imediatamente disto uma canção patriótica ; e a façanha é por toda a Inglaterra popularizada numa estampa , em que se vê o general libertador e o general sitiado apertando-se a mão com veemência , no primeiro plano , entre cavalos empinados e granadeiros belos como Apoios , que expiram em atitude nobre !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 76,
+        "end_offset": 86
+      },
+      {
+        "entity_id": 2,
+        "text": "o general libertador",
+        "label": "PERSON",
+        "start_offset": 128,
+        "end_offset": 148
+      },
+      {
+        "entity_id": 3,
+        "text": "o general sitiado",
+        "label": "PERSON",
+        "start_offset": 151,
+        "end_offset": 168
+      }
+    ]
+  },
+  {
+    "doc_id": 21,
+    "doc_text": "Foi assim em 1847 ; há de ser assim em 1880 .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "1847",
+        "label": "DATE",
+        "start_offset": 13,
+        "end_offset": 17
+      },
+      {
+        "entity_id": 2,
+        "text": "1880",
+        "label": "DATE",
+        "start_offset": 39,
+        "end_offset": 43
+      }
+    ]
+  },
+  {
+    "doc_id": 22,
+    "doc_text": "No entanto , em desfiladeiro e monte , milhares de homens , que ou defendiam a pátria ou morriam pela fronteira científica , lá ficam , pasto de corvos o que não é , no Afeganistão , uma respeitável imagem de retórica :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a pátria",
+        "label": "ORG",
+        "start_offset": 77,
+        "end_offset": 85
+      },
+      {
+        "entity_id": 2,
+        "text": "Afeganistão",
+        "label": "GPE",
+        "start_offset": 169,
+        "end_offset": 180
+      }
+    ]
+  },
+  {
+    "doc_id": 23,
+    "doc_text": "aí , são os corvos que nas cidades fazem a limpeza das ruas , comendo as imundícies , e em campos de batalha purificam o ar , devorando os restos das derrotas .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "nas cidades",
+        "label": "LOC",
+        "start_offset": 23,
+        "end_offset": 34
+      },
+      {
+        "entity_id": 2,
+        "text": "campos de batalha",
+        "label": "LOC",
+        "start_offset": 91,
+        "end_offset": 108
+      }
+    ]
+  },
+  {
+    "doc_id": 24,
+    "doc_text": "Uma canção patriótica , uma estampa idiota , nas salas de jantar , mais tarde uma linha de prosa numa página de crônica ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "nas salas de jantar",
+        "label": "LOC",
+        "start_offset": 45,
+        "end_offset": 64
+      }
+    ]
+  },
+  {
+    "doc_id": 25,
+    "doc_text": "No entanto a Inglaterra goza por algum tempo a grande vitória do Afeganistão com a certeza de ter de recomeçar daqui a dez anos ou quinze anos ; porque nem pode conquistar e anexar um vasto reino , que é grande como a França , nem pode consentir , colados à sua ilharga , uns poucos de milhões de homens fanáticos , batalhadores e hostis .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 13,
+        "end_offset": 23
+      },
+      {
+        "entity_id": 2,
+        "text": "Afeganistão",
+        "label": "GPE",
+        "start_offset": 65,
+        "end_offset": 76
+      },
+      {
+        "entity_id": 3,
+        "text": "França",
+        "label": "GPE",
+        "start_offset": 218,
+        "end_offset": 224
+      }
+    ]
+  },
+  {
+    "doc_id": 26,
+    "doc_text": "São as fortes necessidades de um grande império .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "império",
+        "label": "ORG",
+        "start_offset": 40,
+        "end_offset": 47
+      }
+    ]
+  },
+  {
+    "doc_id": 27,
+    "doc_text": "Antes possuir apenas um quintalejo , com uma vaca para o leite e dois pés de alface para as merendas de Verão ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Verão",
+        "label": "DATE",
+        "start_offset": 104,
+        "end_offset": 109
+      }
+    ]
+  },
+  {
+    "doc_id": 28,
+    "doc_text": "Outra história melancólica é a da Irlanda .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 34,
+        "end_offset": 41
+      }
+    ]
+  },
+  {
+    "doc_id": 29,
+    "doc_text": "Quem não conhece as queixas seculares da Irlanda , da Verde",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 41,
+        "end_offset": 48
+      },
+      {
+        "entity_id": 2,
+        "text": "Verde",
+        "label": "GPE",
+        "start_offset": 54,
+        "end_offset": 59
+      }
+    ]
+  },
+  {
+    "doc_id": 30,
+    "doc_text": "Em , terra de bardos e terra de santos , onde uma plebe conquistada , resto nobre de raça céltica , esmagada por um feudalismo agrário , vivendo em buracos como os servos góticos , vai desesperadamente disputando à urze , à rocha , ao pântano , magras tiras de terra , onde cultiva em lágrimas a batata ?",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "terra de bardos",
+        "label": "LOC",
+        "start_offset": 5,
+        "end_offset": 20
+      },
+      {
+        "entity_id": 2,
+        "text": "terra de santos",
+        "label": "LOC",
+        "start_offset": 23,
+        "end_offset": 38
+      },
+      {
+        "entity_id": 3,
+        "text": "uma plebe conquistada",
+        "label": "LOC",
+        "start_offset": 46,
+        "end_offset": 67
+      },
+      {
+        "entity_id": 4,
+        "text": "os servos góticos",
+        "label": "LOC",
+        "start_offset": 161,
+        "end_offset": 178
+      }
+    ]
+  },
+  {
+    "doc_id": 31,
+    "doc_text": "Todo o mundo sabe isto e desgraçadamente esta Irlanda de 2 poema e de novela é , em parte , verdadeira : além dos poucos distritos onde a agricultura é rica como em qualquer dos ubérrimos condados ingleses , além de Cork ou Belfast , que têm uma indústria forte a Irlanda permanece o país da miséria , bem representada nessa estampa romântica em que ela está , em andrajos , à beira de um charco , com o filhinho nos braços morrendo-lhe da falta de leite , e o cão ao lado , tão magro como ela , ladrado em vão por socorro ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 46,
+        "end_offset": 53
+      },
+      {
+        "entity_id": 2,
+        "text": "ubérrimos condados ingleses",
+        "label": "LOC",
+        "start_offset": 178,
+        "end_offset": 205
+      },
+      {
+        "entity_id": 3,
+        "text": "Cork",
+        "label": "GPE",
+        "start_offset": 216,
+        "end_offset": 220
+      },
+      {
+        "entity_id": 4,
+        "text": "Belfast",
+        "label": "GPE",
+        "start_offset": 224,
+        "end_offset": 231
+      },
+      {
+        "entity_id": 5,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 264,
+        "end_offset": 271
+      }
+    ]
+  },
+  {
+    "doc_id": 32,
+    "doc_text": "Os males da Irlanda , muito antigos , muito complexos , provêm sobretudo do sistema semifeudal da propriedade .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 12,
+        "end_offset": 19
+      }
+    ]
+  },
+  {
+    "doc_id": 33,
+    "doc_text": "O povo irlandês é numeroso , exageradamente prolífico ( nem a emigração , nem a morte , nem as epidemias , aliviam esta ilha muito cheia ) , e vive numa terra pobre de cultura , estreita , apenas no seu terço trabalhada : os proprietários , lordes ingleses ou escoceses , sempre ausentes das terras , não admitindo a despesa de um xelim para as melhorar , estão em Paris , estão em Londres , comendo pêssegos em Janeiro e jogando pelos clubes o whist a libra o tento : os seus procuradores e agentes , criaturas vorazes , sem ligação com o solo nem com a raça , forçados a remeter incessantemente dinheiro a suas senhorias , interessados em conservar a procuradoria , caem sobre o rendeiro , levantam-lhe a renda , forçam-no a vendas desastrosas , enlaçam-no na usura , tributam-no feudalmente , apertam-no com desespero como a um limão meio seco , até que ele verta num gemido o último penny .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "O povo irlandês",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 15
+      },
+      {
+        "entity_id": 2,
+        "text": "terra pobre de cultura",
+        "label": "LOC",
+        "start_offset": 153,
+        "end_offset": 175
+      },
+      {
+        "entity_id": 3,
+        "text": "os proprietários",
+        "label": "PERSON",
+        "start_offset": 222,
+        "end_offset": 238
+      },
+      {
+        "entity_id": 4,
+        "text": "lordes ingleses ou escoceses",
+        "label": "PERSON",
+        "start_offset": 241,
+        "end_offset": 269
+      },
+      {
+        "entity_id": 5,
+        "text": "Paris",
+        "label": "GPE",
+        "start_offset": 365,
+        "end_offset": 370
+      },
+      {
+        "entity_id": 6,
+        "text": "Londres",
+        "label": "GPE",
+        "start_offset": 382,
+        "end_offset": 389
+      },
+      {
+        "entity_id": 7,
+        "text": "Janeiro",
+        "label": "DATE",
+        "start_offset": 412,
+        "end_offset": 419
+      },
+      {
+        "entity_id": 8,
+        "text": "clubes",
+        "label": "LOC",
+        "start_offset": 436,
+        "end_offset": 442
+      },
+      {
+        "entity_id": 9,
+        "text": "os seus procuradores e agentes",
+        "label": "PERSON",
+        "start_offset": 469,
+        "end_offset": 499
+      }
+    ]
+  },
+  {
+    "doc_id": 34,
+    "doc_text": "Se o miserável , este ano , fatigando o torrão , sustentando-se de ervas secas , economizando o lume quando há seis palmos de neve , consegue arrancar de si a soma que sua senhoria , o lorde , reclama para oferecer uma esmeralda à loura Fanny ou à pálida Clementine , para o ano lá está enleado na dívida , sem meios de comprar a semente , com uma terra exausta a seus pés ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "o miserável",
+        "label": "PERSON",
+        "start_offset": 3,
+        "end_offset": 14
+      },
+      {
+        "entity_id": 2,
+        "text": "o lorde",
+        "label": "PERSON",
+        "start_offset": 183,
+        "end_offset": 190
+      },
+      {
+        "entity_id": 3,
+        "text": "Fanny",
+        "label": "PERSON",
+        "start_offset": 237,
+        "end_offset": 242
+      },
+      {
+        "entity_id": 4,
+        "text": "Clementine",
+        "label": "PERSON",
+        "start_offset": 255,
+        "end_offset": 265
+      }
+    ]
+  },
+  {
+    "doc_id": 35,
+    "doc_text": "Então o procurador , de lei em punho , vem , corre , penhora-o , vende-lhe o catre , expulsa-o do casebre , atira-lhe mulher , criancinhas e avós entrevados para as pedras do caminho ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "o procurador",
+        "label": "PERSON",
+        "start_offset": 6,
+        "end_offset": 18
+      }
+    ]
+  },
+  {
+    "doc_id": 36,
+    "doc_text": "E aí vai mais um bando de desgraçados engrossar o lamentável proletariado que povoa a verde ilha dos bardos .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "um bando de desgraçados",
+        "label": "PERSON",
+        "start_offset": 14,
+        "end_offset": 37
+      }
+    ]
+  },
+  {
+    "doc_id": 37,
+    "doc_text": "Esta população , com o ventre vazio , os pés nus sobre a geada , volta-se então para a Inglaterra , a mãe Inglaterra , que tem a lei , que tem a força , que tem a responsabilidade : a Inglaterra , comovida na sua fibra cristã , volta-se para os seus economistas , os seus políticos : estes indivíduos pousam as suas vastas frontes nas suas vastas mãos , arrancam das concavidades da sua sabedoria farisaica esta resposta , tenebrosa resposta da Meia Idade às reclamações do sofrimento humano : Paciência , o remédio está no céu .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Esta população",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 14
+      },
+      {
+        "entity_id": 2,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 87,
+        "end_offset": 97
+      },
+      {
+        "entity_id": 3,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 106,
+        "end_offset": 116
+      },
+      {
+        "entity_id": 4,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 184,
+        "end_offset": 194
+      },
+      {
+        "entity_id": 5,
+        "text": "os seus economistas",
+        "label": "PERSON",
+        "start_offset": 242,
+        "end_offset": 261
+      },
+      {
+        "entity_id": 6,
+        "text": "os seus políticos",
+        "label": "PERSON",
+        "start_offset": 264,
+        "end_offset": 281
+      },
+      {
+        "entity_id": 7,
+        "text": "estes indivíduos",
+        "label": "PERSON",
+        "start_offset": 284,
+        "end_offset": 300
+      }
+    ]
+  },
+  {
+    "doc_id": 38,
+    "doc_text": "A Inglaterra , valendo-se copiosamente do clero católico da Irlanda e da religiosidade da plebe para a manter na resignação da miséria , acena-lhe com as promessas cor de ouro da bem-aventurança é um salutar espetáculo .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 2,
+        "end_offset": 12
+      },
+      {
+        "entity_id": 2,
+        "text": "clero católico",
+        "label": "ORG",
+        "start_offset": 42,
+        "end_offset": 56
+      },
+      {
+        "entity_id": 3,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 60,
+        "end_offset": 67
+      },
+      {
+        "entity_id": 4,
+        "text": "plebe",
+        "label": "PERSON",
+        "start_offset": 90,
+        "end_offset": 95
+      }
+    ]
+  },
+  {
+    "doc_id": 39,
+    "doc_text": "3 Sejamos porém justos : a Inglaterra manda também , aos milhões de esfomeados , farinha e dois ou três xelins : e o Punch faz-lhes honra de lhes dedicar pilhérias .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 27,
+        "end_offset": 37
+      },
+      {
+        "entity_id": 2,
+        "text": "milhões de esfomeados",
+        "label": "PERSON",
+        "start_offset": 57,
+        "end_offset": 78
+      },
+      {
+        "entity_id": 3,
+        "text": "o Punch",
+        "label": "PERSON",
+        "start_offset": 115,
+        "end_offset": 122
+      }
+    ]
+  },
+  {
+    "doc_id": 40,
+    "doc_text": "Que o Irlandês , vendo que a fome está nele , a Inglaterra ocupada com o Dr. Tanner , o Punch muito divertido e o céu muito longe faz uma trouxa dos seus andrajos , vai à vila mais próxima , apresenta-se ao comitê dos Fenians ou à seção de Mollie Maguire e diz simplesmente :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "o Irlandês",
+        "label": "PERSON",
+        "start_offset": 4,
+        "end_offset": 14
+      },
+      {
+        "entity_id": 2,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 48,
+        "end_offset": 58
+      },
+      {
+        "entity_id": 3,
+        "text": "Dr. Tanner",
+        "label": "PERSON",
+        "start_offset": 73,
+        "end_offset": 83
+      },
+      {
+        "entity_id": 4,
+        "text": "o Punch",
+        "label": "PERSON",
+        "start_offset": 86,
+        "end_offset": 93
+      },
+      {
+        "entity_id": 5,
+        "text": "vila mais próxima",
+        "label": "LOC",
+        "start_offset": 171,
+        "end_offset": 188
+      },
+      {
+        "entity_id": 6,
+        "text": "comitê dos Fenians",
+        "label": "ORG",
+        "start_offset": 207,
+        "end_offset": 225
+      },
+      {
+        "entity_id": 7,
+        "text": "Mollie Maguire",
+        "label": "ORG",
+        "start_offset": 240,
+        "end_offset": 254
+      }
+    ]
+  },
+  {
+    "doc_id": 41,
+    "doc_text": "Os Fenians , que estiveram um momento desorganizados , mas que têm hoje a prosperidade de uma instituição pública , são uma seita política , com o fim claro de conquistar a independência da Irlanda : o seu meio é uma futura insurreição , batalhas à luz do dia , um esforço heróico de raça que sacode o estrangeiro , E evidente , portanto , que a Inglaterra não tem nada a temer desta associação : uma esquadra no canal de S. José , dez mil homens desembarcados e os Fenians serão , no estilo da canção , como a erva dos campos depois que passou o ceifador , um estendal de coisas sem vida !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Os Fenians",
+        "label": "ORG",
+        "start_offset": 0,
+        "end_offset": 10
+      },
+      {
+        "entity_id": 2,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 190,
+        "end_offset": 197
+      },
+      {
+        "entity_id": 3,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 346,
+        "end_offset": 356
+      },
+      {
+        "entity_id": 4,
+        "text": "canal de S. José",
+        "label": "LOC",
+        "start_offset": 413,
+        "end_offset": 429
+      },
+      {
+        "entity_id": 5,
+        "text": "os Fenians",
+        "label": "ORG",
+        "start_offset": 463,
+        "end_offset": 473
+      }
+    ]
+  },
+  {
+    "doc_id": 42,
+    "doc_text": "Mas não é assim com Mollie Maguire ; esta constitui puramente uma conspiração : os seus estatutos , os seus fins , a sua organização , os seus chefes , tudo está envolvido num mistério , que é o terror na Irlanda ; só são claros os seus crimes .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Mollie Maguire",
+        "label": "ORG",
+        "start_offset": 20,
+        "end_offset": 34
+      },
+      {
+        "entity_id": 2,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 205,
+        "end_offset": 212
+      }
+    ]
+  },
+  {
+    "doc_id": 43,
+    "doc_text": "Uma noite , ou ele ou o seu procurador aparecem a beira de um caminho , com duas balas na cabeça .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "o seu procurador",
+        "label": "PERSON",
+        "start_offset": 22,
+        "end_offset": 38
+      }
+    ]
+  },
+  {
+    "doc_id": 44,
+    "doc_text": "Foi Mollie Maguire : foi ninguém , foi a miséria , foi a Irlanda .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Mollie Maguire",
+        "label": "ORG",
+        "start_offset": 4,
+        "end_offset": 18
+      },
+      {
+        "entity_id": 2,
+        "text": "ninguém",
+        "label": "PERSON",
+        "start_offset": 25,
+        "end_offset": 32
+      },
+      {
+        "entity_id": 3,
+        "text": "a miséria",
+        "label": "PERSON",
+        "start_offset": 39,
+        "end_offset": 48
+      },
+      {
+        "entity_id": 4,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 57,
+        "end_offset": 64
+      }
+    ]
+  },
+  {
+    "doc_id": 45,
+    "doc_text": "Há um senhorio , um agente , que fez uma penhora ?",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "um senhorio",
+        "label": "PERSON",
+        "start_offset": 3,
+        "end_offset": 14
+      },
+      {
+        "entity_id": 2,
+        "text": "um agente",
+        "label": "PERSON",
+        "start_offset": 17,
+        "end_offset": 26
+      }
+    ]
+  },
+  {
+    "doc_id": 46,
+    "doc_text": "A meia-noite , a sua casa começa a arder , e é num momento uma ruína fumegante .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a sua casa",
+        "label": "LOC",
+        "start_offset": 15,
+        "end_offset": 25
+      }
+    ]
+  },
+  {
+    "doc_id": 47,
+    "doc_text": "Mollie Maguire .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Mollie Maguire",
+        "label": "ORG",
+        "start_offset": 0,
+        "end_offset": 14
+      }
+    ]
+  },
+  {
+    "doc_id": 48,
+    "doc_text": "Houve um burguês especulador que comprou o casebre de um proprietário penhorado ?",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "um burguês",
+        "label": "PERSON",
+        "start_offset": 6,
+        "end_offset": 16
+      },
+      {
+        "entity_id": 2,
+        "text": "um proprietário penhorado",
+        "label": "PERSON",
+        "start_offset": 54,
+        "end_offset": 79
+      }
+    ]
+  },
+  {
+    "doc_id": 49,
+    "doc_text": "No outro dia lá está no fundo de uma lagoa , com um pedregulho ao pescoço .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "fundo de uma lagoa",
+        "label": "LOC",
+        "start_offset": 24,
+        "end_offset": 42
+      }
+    ]
+  },
+  {
+    "doc_id": 50,
+    "doc_text": "Todos os dias , nestes últimos meses , são assim , dois , três destes crimes que têm em Inglaterra o nome de agrários .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 88,
+        "end_offset": 98
+      }
+    ]
+  },
+  {
+    "doc_id": 51,
+    "doc_text": "Os tribunais , a polícia , já se não fatigam em devassas e em autos : para quê ?",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Os tribunais",
+        "label": "ORG",
+        "start_offset": 0,
+        "end_offset": 12
+      },
+      {
+        "entity_id": 2,
+        "text": "a polícia",
+        "label": "ORG",
+        "start_offset": 15,
+        "end_offset": 24
+      }
+    ]
+  },
+  {
+    "doc_id": 52,
+    "doc_text": "Mollie Maguire é intangível , Mollie Maguire é impessoal .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Mollie Maguire",
+        "label": "ORG",
+        "start_offset": 0,
+        "end_offset": 14
+      },
+      {
+        "entity_id": 2,
+        "text": "Mollie Maguire",
+        "label": "ORG",
+        "start_offset": 30,
+        "end_offset": 44
+      }
+    ]
+  },
+  {
+    "doc_id": 53,
+    "doc_text": "E se houvesse um magistrado tão desgostoso da vida que quisesse descobrir donde viera a bala , o pedregulho ou o fogo teria certamente , horas depois , o que tanto parecia desejar : um punhal através do peito .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "um magistrado",
+        "label": "PERSON",
+        "start_offset": 14,
+        "end_offset": 27
+      }
+    ]
+  },
+  {
+    "doc_id": 54,
+    "doc_text": "Se Mollie ( Mollie é o diminutivo de Maria ) não é uma divindade , é pelo menos uma degeneração fetichista da divindade : é a tenebrosa padroeira das desforras da plebe , aquela em que os desgraçados abandonados de Deus , do Deus oficial , do Deus da missa , encontram socorro , amizade , força uma sorte de encarnação feminina do Diabo de Sabbath , do Diabo confidente dos servos e dos feiticeiros da meia-noite .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Mollie",
+        "label": "ORG",
+        "start_offset": 3,
+        "end_offset": 9
+      },
+      {
+        "entity_id": 2,
+        "text": "Mollie",
+        "label": "ORG",
+        "start_offset": 12,
+        "end_offset": 18
+      },
+      {
+        "entity_id": 3,
+        "text": "plebe",
+        "label": "PERSON",
+        "start_offset": 163,
+        "end_offset": 168
+      },
+      {
+        "entity_id": 4,
+        "text": "Deus",
+        "label": "PERSON",
+        "start_offset": 215,
+        "end_offset": 219
+      },
+      {
+        "entity_id": 5,
+        "text": "Deus oficial",
+        "label": "PERSON",
+        "start_offset": 225,
+        "end_offset": 237
+      },
+      {
+        "entity_id": 6,
+        "text": "Deus da missa",
+        "label": "PERSON",
+        "start_offset": 243,
+        "end_offset": 256
+      },
+      {
+        "entity_id": 7,
+        "text": "Diabo de Sabbath",
+        "label": "PERSON",
+        "start_offset": 331,
+        "end_offset": 347
+      },
+      {
+        "entity_id": 8,
+        "text": "Diabo confidente dos servos e dos feiticeiros",
+        "label": "PERSON",
+        "start_offset": 353,
+        "end_offset": 398
+      }
+    ]
+  },
+  {
+    "doc_id": 55,
+    "doc_text": "A estas duas associações deve juntar-se uma terceira , legal essa , falando alto nas praças , com jornais , com tabuleta , vivendo sob a proteção da constituição , respeitada da polícia , e que se chama a Liga da Terra .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "nas praças",
+        "label": "LOC",
+        "start_offset": 81,
+        "end_offset": 91
+      },
+      {
+        "entity_id": 2,
+        "text": "polícia",
+        "label": "ORG",
+        "start_offset": 178,
+        "end_offset": 185
+      },
+      {
+        "entity_id": 3,
+        "text": "Liga da Terra",
+        "label": "ORG",
+        "start_offset": 205,
+        "end_offset": 218
+      }
+    ]
+  },
+  {
+    "doc_id": 56,
+    "doc_text": "O seu fim é promover , por meio de meetings e representações , uma vasta agitação , um impulsivo movimento da opinião , que force o parlamento inglês a reformar o sistema agrário .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "parlamento inglês",
+        "label": "ORG",
+        "start_offset": 132,
+        "end_offset": 149
+      }
+    ]
+  },
+  {
+    "doc_id": 57,
+    "doc_text": "Na Irlanda , sempre que dois homens se reúnem conspiram :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 3,
+        "end_offset": 10
+      }
+    ]
+  },
+  {
+    "doc_id": 58,
+    "doc_text": "quando se sentem quatro , apedrejam logo a polícia : que será então quando reconhecerem que são duzentos mil ?",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a polícia",
+        "label": "ORG",
+        "start_offset": 41,
+        "end_offset": 50
+      }
+    ]
+  },
+  {
+    "doc_id": 59,
+    "doc_text": "E ao mesmo tempo os homens que a dirigem são espíritos positivos e experimentados .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "os homens",
+        "label": "PERSON",
+        "start_offset": 17,
+        "end_offset": 26
+      }
+    ]
+  },
+  {
+    "doc_id": 60,
+    "doc_text": "Sente-se que os chefes deste movimento , sabendo bem que da Inglaterra nada têm a esperar , estão simplesmente , sob as aparências da legalidade , organizando a insurreição : formular um programa prático para o parlamento votar seria , na opinião deles , ocioso e pueril : as declamações verbosas em que se fale muito de legalidade , ordem , parlamentarismo bastam para iludir a política ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "os chefes",
+        "label": "PERSON",
+        "start_offset": 13,
+        "end_offset": 22
+      },
+      {
+        "entity_id": 2,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 60,
+        "end_offset": 70
+      }
+    ]
+  },
+  {
+    "doc_id": 61,
+    "doc_text": "E não é duvidoso que , num certo momento , Fenians , Mollie Maguire e Liga da Terra formarão um só movimento o da revolta desesperada .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Fenians",
+        "label": "ORG",
+        "start_offset": 43,
+        "end_offset": 50
+      },
+      {
+        "entity_id": 2,
+        "text": "Mollie Maguire",
+        "label": "ORG",
+        "start_offset": 53,
+        "end_offset": 67
+      },
+      {
+        "entity_id": 3,
+        "text": "Liga da Terra",
+        "label": "ORG",
+        "start_offset": 70,
+        "end_offset": 83
+      }
+    ]
+  },
+  {
+    "doc_id": 62,
+    "doc_text": "Este era o estado da Irlanda há dois meses , quando se deu o caso inesperado do Bill de Compensação .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 21,
+        "end_offset": 28
+      }
+    ]
+  },
+  {
+    "doc_id": 63,
+    "doc_text": "Este projeto de lei , apresentado pelo ministro Gladstone ( parte por um sentimento liberal de justiça , parte para agradecer os fortes serviços dos Irlandeses nas últimas eleições ) , não trazia certamente um remate aos males da Irlanda ; mas , coarctando os abusos dos senhores , dificultando a arbitrariedade das expulsões , modificando a legislação bárbara das penhoras , aliviava o trabalhador irlandês do férreo calcanhar feudal que o esmaga .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "ministro Gladstone",
+        "label": "PERSON",
+        "start_offset": 39,
+        "end_offset": 57
+      },
+      {
+        "entity_id": 2,
+        "text": "Irlandeses",
+        "label": "PERSON",
+        "start_offset": 149,
+        "end_offset": 159
+      },
+      {
+        "entity_id": 3,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 230,
+        "end_offset": 237
+      },
+      {
+        "entity_id": 4,
+        "text": "o trabalhador irlandês",
+        "label": "PERSON",
+        "start_offset": 385,
+        "end_offset": 407
+      }
+    ]
+  },
+  {
+    "doc_id": 64,
+    "doc_text": "O bill passou aos aplausos da Câmara dos Comuns :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Câmara dos Comuns",
+        "label": "ORG",
+        "start_offset": 30,
+        "end_offset": 47
+      }
+    ]
+  },
+  {
+    "doc_id": 65,
+    "doc_text": "mas escuso de acrescentar que a Câmara dos Lordes , essa augusta e gótica assembleia de senhores semifeudais , o rejeitou com horror , como a obra mesma do liberalismo satânico !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Câmara dos Lordes",
+        "label": "ORG",
+        "start_offset": 32,
+        "end_offset": 49
+      }
+    ]
+  },
+  {
+    "doc_id": 66,
+    "doc_text": "Vêem daí o resultado : os agitadores da Irlanda , os seus profetas , os seus chefes , apossaram-se com entusiasmo desta rejeição da Câmara dos Lordes e utilizaram-na tão habilmente como António utilizou a túnica ensanguentada de César .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "os agitadores",
+        "label": "PERSON",
+        "start_offset": 23,
+        "end_offset": 36
+      },
+      {
+        "entity_id": 2,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 40,
+        "end_offset": 47
+      },
+      {
+        "entity_id": 3,
+        "text": "os seus profetas",
+        "label": "PERSON",
+        "start_offset": 50,
+        "end_offset": 66
+      },
+      {
+        "entity_id": 4,
+        "text": "os seus chefes",
+        "label": "PERSON",
+        "start_offset": 69,
+        "end_offset": 83
+      },
+      {
+        "entity_id": 5,
+        "text": "Câmara dos Lordes",
+        "label": "ORG",
+        "start_offset": 132,
+        "end_offset": 149
+      },
+      {
+        "entity_id": 6,
+        "text": "António",
+        "label": "PERSON",
+        "start_offset": 186,
+        "end_offset": 193
+      },
+      {
+        "entity_id": 7,
+        "text": "César",
+        "label": "PERSON",
+        "start_offset": 229,
+        "end_offset": 234
+      }
+    ]
+  },
+  {
+    "doc_id": 67,
+    "doc_text": "Foram-na mostrando à plebe indignada , por campos e aldeias , gritando bem alto :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "plebe indignada",
+        "label": "PERSON",
+        "start_offset": 21,
+        "end_offset": 36
+      },
+      {
+        "entity_id": 2,
+        "text": "campos e aldeias",
+        "label": "LOC",
+        "start_offset": 43,
+        "end_offset": 59
+      }
+    ]
+  },
+  {
+    "doc_id": 68,
+    "doc_text": "Aqui está o que fizeram os lordes , os vossos amos , os vossos exploradores !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "os lordes",
+        "label": "PERSON",
+        "start_offset": 24,
+        "end_offset": 33
+      },
+      {
+        "entity_id": 2,
+        "text": "os vossos amos",
+        "label": "ORG",
+        "start_offset": 36,
+        "end_offset": 50
+      },
+      {
+        "entity_id": 3,
+        "text": "os vossos exploradores",
+        "label": "PERSON",
+        "start_offset": 53,
+        "end_offset": 75
+      }
+    ]
+  },
+  {
+    "doc_id": 69,
+    "doc_text": "A primeira proposta justa , em bem da Irlanda , que se lhes apresenta , repelem-na !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 38,
+        "end_offset": 45
+      }
+    ]
+  },
+  {
+    "doc_id": 70,
+    "doc_text": "E desde então a Irlanda prepara-se ardentemente para a insurreição : apesar dos cruzeiros que vigiam a costa , todos os dias há desembarques de armas ; o 5 dinheiro , os voluntários afluem da América : pelos campos vêem-se grupos de duzentos , trezentos homens , de espingardas ao ombro , fazendo exercícios como regimentos cm vésperas de campanha ;",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 16,
+        "end_offset": 23
+      },
+      {
+        "entity_id": 2,
+        "text": "a costa",
+        "label": "LOC",
+        "start_offset": 101,
+        "end_offset": 108
+      },
+      {
+        "entity_id": 3,
+        "text": "América",
+        "label": "GPE",
+        "start_offset": 192,
+        "end_offset": 199
+      },
+      {
+        "entity_id": 4,
+        "text": "campos",
+        "label": "LOC",
+        "start_offset": 208,
+        "end_offset": 214
+      }
+    ]
+  },
+  {
+    "doc_id": 71,
+    "doc_text": "ainda que seja agora a época das colheitas , a população não está nos campos , está nos meetings , nos clubes ; e os tribunos , os agitadores , prodigalizam-se sem repouso .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a população",
+        "label": "PERSON",
+        "start_offset": 45,
+        "end_offset": 56
+      },
+      {
+        "entity_id": 2,
+        "text": "campos",
+        "label": "LOC",
+        "start_offset": 70,
+        "end_offset": 76
+      },
+      {
+        "entity_id": 3,
+        "text": "meetings",
+        "label": "LOC",
+        "start_offset": 88,
+        "end_offset": 96
+      },
+      {
+        "entity_id": 4,
+        "text": "clubes",
+        "label": "LOC",
+        "start_offset": 103,
+        "end_offset": 109
+      },
+      {
+        "entity_id": 5,
+        "text": "tribunos",
+        "label": "LOC",
+        "start_offset": 117,
+        "end_offset": 125
+      },
+      {
+        "entity_id": 6,
+        "text": "os agitadores",
+        "label": "PERSON",
+        "start_offset": 128,
+        "end_offset": 141
+      }
+    ]
+  },
+  {
+    "doc_id": 72,
+    "doc_text": "Um deles , Redathd , exclamava há dias :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Redathd",
+        "label": "PERSON",
+        "start_offset": 11,
+        "end_offset": 18
+      }
+    ]
+  },
+  {
+    "doc_id": 73,
+    "doc_text": "E citam-nos a palavra divina daquele que disse : < quote > Dai a César o que é de César !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "César",
+        "label": "PERSON",
+        "start_offset": 65,
+        "end_offset": 70
+      },
+      {
+        "entity_id": 2,
+        "text": "César",
+        "label": "PERSON",
+        "start_offset": 82,
+        "end_offset": 87
+      }
+    ]
+  },
+  {
+    "doc_id": 74,
+    "doc_text": "< quote > Houve só um homem , Brutus , que deu a César o que a César era devido , um punhal através do coração !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Brutus",
+        "label": "PERSON",
+        "start_offset": 30,
+        "end_offset": 36
+      },
+      {
+        "entity_id": 2,
+        "text": "César",
+        "label": "PERSON",
+        "start_offset": 49,
+        "end_offset": 54
+      },
+      {
+        "entity_id": 3,
+        "text": "César",
+        "label": "PERSON",
+        "start_offset": 63,
+        "end_offset": 68
+      }
+    ]
+  },
+  {
+    "doc_id": 75,
+    "doc_text": "Agora imagine-se isto lançado a uma multidão oprimida , com gestos teatrais desta raça violenta , de noite , num destes sinistros descampados da Irlanda , que são todos rocha e urze , ao clarão de archotes , dando aquela intermitência de treva e brilho que é como a alma mesma da Irlanda e veja-se o efeito !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 145,
+        "end_offset": 152
+      },
+      {
+        "entity_id": 2,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 280,
+        "end_offset": 287
+      }
+    ]
+  },
+  {
+    "doc_id": 76,
+    "doc_text": "Em Inglaterra , mesmo os otimistas consideram a insurreição quase inevitável para os frios do Outono .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 3,
+        "end_offset": 13
+      },
+      {
+        "entity_id": 2,
+        "text": "os otimistas",
+        "label": "PERSON",
+        "start_offset": 22,
+        "end_offset": 34
+      },
+      {
+        "entity_id": 3,
+        "text": "Outono",
+        "label": "DATE",
+        "start_offset": 94,
+        "end_offset": 100
+      }
+    ]
+  },
+  {
+    "doc_id": 77,
+    "doc_text": "E o honesto John Bull prepara-se :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "John Bull",
+        "label": "PERSON",
+        "start_offset": 12,
+        "end_offset": 21
+      }
+    ]
+  },
+  {
+    "doc_id": 78,
+    "doc_text": "já o ministro do Interior está em Dublin , e é iminente a declaração da lei marcial ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "o ministro do Interior",
+        "label": "PERSON",
+        "start_offset": 3,
+        "end_offset": 25
+      },
+      {
+        "entity_id": 2,
+        "text": "Dublin",
+        "label": "GPE",
+        "start_offset": 34,
+        "end_offset": 40
+      }
+    ]
+  },
+  {
+    "doc_id": 79,
+    "doc_text": "Neste ponto , radicais e conservadores são unânimes : se a Irlanda se levanta , que se esmague a Irlanda !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "radicais",
+        "label": "PERSON",
+        "start_offset": 14,
+        "end_offset": 22
+      },
+      {
+        "entity_id": 2,
+        "text": "conservadores",
+        "label": "PERSON",
+        "start_offset": 25,
+        "end_offset": 38
+      },
+      {
+        "entity_id": 3,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 59,
+        "end_offset": 66
+      },
+      {
+        "entity_id": 4,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 97,
+        "end_offset": 104
+      }
+    ]
+  },
+  {
+    "doc_id": 80,
+    "doc_text": "Somente John Buhl declara que o seu coração há de chorar enquanto a sua mão castigar ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "John Buhl",
+        "label": "PERSON",
+        "start_offset": 8,
+        "end_offset": 17
+      }
+    ]
+  },
+  {
+    "doc_id": 81,
+    "doc_text": "O jornal Standard , o venerável Standard , tinha há dias uma frase adorável :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "O jornal Standard",
+        "label": "ORG",
+        "start_offset": 0,
+        "end_offset": 17
+      },
+      {
+        "entity_id": 2,
+        "text": "Standard",
+        "label": "ORG",
+        "start_offset": 32,
+        "end_offset": 40
+      }
+    ]
+  },
+  {
+    "doc_id": 82,
+    "doc_text": "Se , como é de temer , a Irlanda vier a esquecer-se do que deve a si e à Inglaterra , exclamava o solene Standard , é doloroso pensar que no próximo Inverno , para manter a integridade do império , a santidade da lei e a inviolabilidade da propriedade , nós teremos de ir , com o coração negro de dor , mas a espada firme na mão , levar à Irlanda , à ilha irmã , à ilha bem-amada , uma necessária exterminação .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 25,
+        "end_offset": 32
+      },
+      {
+        "entity_id": 2,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 73,
+        "end_offset": 83
+      },
+      {
+        "entity_id": 3,
+        "text": "o solene Standard",
+        "label": "ORG",
+        "start_offset": 96,
+        "end_offset": 113
+      },
+      {
+        "entity_id": 4,
+        "text": "Inverno",
+        "label": "DATE",
+        "start_offset": 149,
+        "end_offset": 156
+      },
+      {
+        "entity_id": 5,
+        "text": "império",
+        "label": "ORG",
+        "start_offset": 188,
+        "end_offset": 195
+      },
+      {
+        "entity_id": 6,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 339,
+        "end_offset": 346
+      },
+      {
+        "entity_id": 7,
+        "text": "ilha irmã",
+        "label": "LOC",
+        "start_offset": 351,
+        "end_offset": 360
+      },
+      {
+        "entity_id": 8,
+        "text": "ilha bem-amada",
+        "label": "LOC",
+        "start_offset": 365,
+        "end_offset": 379
+      }
+    ]
+  },
+  {
+    "doc_id": 83,
+    "doc_text": "Mas o sentimento é curioso e raro : seria um espetáculo maravilhoso ver , no próximo Inverno , John Bull percorrendo a Irlanda , cheio de ferocidade e afogado em ternura , com os olhos a escorrer de lágrimas e a sua baioneta a pingar de sangue ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Inverno",
+        "label": "DATE",
+        "start_offset": 85,
+        "end_offset": 92
+      },
+      {
+        "entity_id": 2,
+        "text": "John Bull",
+        "label": "PERSON",
+        "start_offset": 95,
+        "end_offset": 104
+      },
+      {
+        "entity_id": 3,
+        "text": "Irlanda",
+        "label": "GPE",
+        "start_offset": 119,
+        "end_offset": 126
+      }
+    ]
+  },
+  {
+    "doc_id": 84,
+    "doc_text": "Ainda as fatais necessidades de um grande império !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "império",
+        "label": "ORG",
+        "start_offset": 42,
+        "end_offset": 49
+      }
+    ]
+  },
+  {
+    "doc_id": 85,
+    "doc_text": "6 Outubro chegou , e com este mês , em que as folhas caem , começam aqui a aparecer os livros , folhas às vezes tão efêmeras como as das árvores , e não tendo como elas o encanto do verde , do murmúrio e da sombra .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Outubro",
+        "label": "DATE",
+        "start_offset": 2,
+        "end_offset": 9
+      }
+    ]
+  },
+  {
+    "doc_id": 86,
+    "doc_text": "Estes dois meses , Setembro e Outubro ( e eles merecem-no porque como cor , luz , repouso , são os mais simpáticos do ano ) , têm acumulado em si as mais interessantes seasons , as estações mais fecundas da vida inglesa .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Setembro",
+        "label": "DATE",
+        "start_offset": 19,
+        "end_offset": 27
+      },
+      {
+        "entity_id": 2,
+        "text": "Outubro",
+        "label": "DATE",
+        "start_offset": 30,
+        "end_offset": 37
+      }
+    ]
+  },
+  {
+    "doc_id": 87,
+    "doc_text": "A London-season , a célebre estação de Londres , quando a aristocracia , maior e menor , os dez mil de cima , como se dizia antigamente , o folhado , como se diz agora , recolhe dos parques e palácios do campo aos seus palacetes e jardinetes de Londres passa-se em Abril , Junho e Julho , verdade seja .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a aristocracia",
+        "label": "PERSON",
+        "start_offset": 56,
+        "end_offset": 70
+      },
+      {
+        "entity_id": 2,
+        "text": "parques e palácios do campo",
+        "label": "LOC",
+        "start_offset": 182,
+        "end_offset": 209
+      },
+      {
+        "entity_id": 3,
+        "text": "palacetes e jardinetes",
+        "label": "LOC",
+        "start_offset": 219,
+        "end_offset": 241
+      },
+      {
+        "entity_id": 4,
+        "text": "Londres",
+        "label": "GPE",
+        "start_offset": 245,
+        "end_offset": 252
+      },
+      {
+        "entity_id": 5,
+        "text": "Abril",
+        "label": "DATE",
+        "start_offset": 265,
+        "end_offset": 270
+      },
+      {
+        "entity_id": 6,
+        "text": "Junho",
+        "label": "DATE",
+        "start_offset": 273,
+        "end_offset": 278
+      },
+      {
+        "entity_id": 7,
+        "text": "Julho",
+        "label": "DATE",
+        "start_offset": 281,
+        "end_offset": 286
+      }
+    ]
+  },
+  {
+    "doc_id": 88,
+    "doc_text": "Olhem-me para estas sábias , úteis , viris , solenes seasons , que abundam nestes dourados meses de Setembro e Outubro .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Setembro",
+        "label": "DATE",
+        "start_offset": 100,
+        "end_offset": 108
+      },
+      {
+        "entity_id": 2,
+        "text": "Outubro",
+        "label": "DATE",
+        "start_offset": 111,
+        "end_offset": 118
+      }
+    ]
+  },
+  {
+    "doc_id": 89,
+    "doc_text": "Toda a verde superfície da Inglaterra está então de norte a sul salpicada de manchas negras .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 27,
+        "end_offset": 37
+      }
+    ]
+  },
+  {
+    "doc_id": 90,
+    "doc_text": "Aqui , duzentos indivíduos carrancudos e descontentes elaboram uma nova ordem social ;",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "indivíduos carrancudos e descontentes",
+        "label": "PERSON",
+        "start_offset": 16,
+        "end_offset": 53
+      }
+    ]
+  },
+  {
+    "doc_id": 91,
+    "doc_text": "além , uma multidão de sábios , acocorados , semanas inteiras , em torno de um objeto escuro , não podem chegar à conclusão se é um tijolo vilmente recente ou uma laje da câmara nupcial da rainha Guinevra ; e adiante cavalheiros anafados e luzidios assentam a doutrina definitiva da engorda do leitão , esse amor !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "multidão de sábios",
+        "label": "PERSON",
+        "start_offset": 11,
+        "end_offset": 29
+      },
+      {
+        "entity_id": 2,
+        "text": "câmara nupcial",
+        "label": "LOC",
+        "start_offset": 171,
+        "end_offset": 185
+      },
+      {
+        "entity_id": 3,
+        "text": "rainha Guinevra",
+        "label": "PERSON",
+        "start_offset": 189,
+        "end_offset": 204
+      },
+      {
+        "entity_id": 4,
+        "text": "cavalheiros anafados e luzidios",
+        "label": "PERSON",
+        "start_offset": 217,
+        "end_offset": 248
+      }
+    ]
+  },
+  {
+    "doc_id": 92,
+    "doc_text": "Os congressos mais notáveis este ano foram o de medicina em Londres , a que assistiram mil e trezentos congressistas médicos e cirurgiões dos dois mundos e dos dois sexos , e onde se prometeu à humanidade , para daqui a anos , a supressão das epidemias pelas vacinas ; o da British Association , a grande Sociedade das Ciências ( congresso anual celebrado este ano em York ) , em que o presidente , Sir John Lubbock , esse amável sábio que tem passado a existência a estudar as civilizações inferiores dos insetos , laboriosas democracias de formigas , deploráveis oligarquias de abelhas ocupou-se desta vez , dando um balanço à ciência durante os últimos cinquenta anos , a mostrar algumas das estupendas habilidades desse outro efêmero inseto , o homem : e , enfim , um congresso anual da Igreja , celebrado em Newcastle , composto de bispos , dignitários eclesiásticos , teólogos , doutores em divindade , este largo clero anglicano , o mais douto e literário da Europa ; entre outros assuntos discutiu-se 7 a influência da arte na vida e no pensar religioso .. :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Londres",
+        "label": "GPE",
+        "start_offset": 60,
+        "end_offset": 67
+      },
+      {
+        "entity_id": 2,
+        "text": "congressistas médicos e cirurgiões",
+        "label": "PERSON",
+        "start_offset": 103,
+        "end_offset": 137
+      },
+      {
+        "entity_id": 3,
+        "text": "British Association",
+        "label": "ORG",
+        "start_offset": 274,
+        "end_offset": 293
+      },
+      {
+        "entity_id": 4,
+        "text": "Sociedade das Ciências",
+        "label": "ORG",
+        "start_offset": 305,
+        "end_offset": 327
+      },
+      {
+        "entity_id": 5,
+        "text": "York",
+        "label": "GPE",
+        "start_offset": 368,
+        "end_offset": 372
+      },
+      {
+        "entity_id": 6,
+        "text": "Sir John Lubbock",
+        "label": "PERSON",
+        "start_offset": 399,
+        "end_offset": 415
+      },
+      {
+        "entity_id": 7,
+        "text": "Igreja",
+        "label": "ORG",
+        "start_offset": 791,
+        "end_offset": 797
+      },
+      {
+        "entity_id": 8,
+        "text": "Newcastle",
+        "label": "GPE",
+        "start_offset": 813,
+        "end_offset": 822
+      },
+      {
+        "entity_id": 9,
+        "text": "Europa",
+        "label": "GPE",
+        "start_offset": 966,
+        "end_offset": 972
+      }
+    ]
+  },
+  {
+    "doc_id": 93,
+    "doc_text": "mas , quanto a mim , o resultado mais nítido foi o revelar incidentalmente que a frequentação dos templos , em Inglaterra , diminui de um terço todos os dez anos , ao passo que o espírito de religiosidade cresce nas massas , tornando-se assim o sentimento religioso cada dia mais desprendido das formas caducas e perecíveis das religiões .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a mim",
+        "label": "PERSON",
+        "start_offset": 13,
+        "end_offset": 18
+      },
+      {
+        "entity_id": 2,
+        "text": "templos",
+        "label": "LOC",
+        "start_offset": 98,
+        "end_offset": 105
+      },
+      {
+        "entity_id": 3,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 111,
+        "end_offset": 121
+      }
+    ]
+  },
+  {
+    "doc_id": 94,
+    "doc_text": "Até o dos browninguistas .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "browninguistas",
+        "label": "ORG",
+        "start_offset": 10,
+        "end_offset": 24
+      }
+    ]
+  },
+  {
+    "doc_id": 95,
+    "doc_text": "Não sabem o que são os browninguistas ?",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "os browninguistas",
+        "label": "ORG",
+        "start_offset": 20,
+        "end_offset": 37
+      }
+    ]
+  },
+  {
+    "doc_id": 96,
+    "doc_text": "Uma vasta associação tendo por fim estudar , comentar , interpretar , venerar , propagar , ilustrar , divinizar as obras do poeta Browning .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Browning",
+        "label": "PERSON",
+        "start_offset": 130,
+        "end_offset": 138
+      }
+    ]
+  },
+  {
+    "doc_id": 97,
+    "doc_text": "Browning é sem dúvida , com Shelley , Shakespeare e Milton , um dos quatro príncipes da poesia inglesa :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Browning",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 8
+      },
+      {
+        "entity_id": 2,
+        "text": "Shelley",
+        "label": "PERSON",
+        "start_offset": 28,
+        "end_offset": 35
+      },
+      {
+        "entity_id": 3,
+        "text": "Shakespeare",
+        "label": "PERSON",
+        "start_offset": 38,
+        "end_offset": 49
+      },
+      {
+        "entity_id": 4,
+        "text": "Milton",
+        "label": "PERSON",
+        "start_offset": 52,
+        "end_offset": 58
+      }
+    ]
+  },
+  {
+    "doc_id": 98,
+    "doc_text": "Por isso mesmo que o divinizam , o amesquinham : não é então o grande poeta de Inglaterra , é o ídolo particular dos browninguistas , deixa assim de ser um espírito falando a espíritos para ser apenas um manipanso aterrorizando supersticiosos .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "o grande poeta",
+        "label": "PERSON",
+        "start_offset": 61,
+        "end_offset": 75
+      },
+      {
+        "entity_id": 2,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 79,
+        "end_offset": 89
+      },
+      {
+        "entity_id": 3,
+        "text": "o ídolo particular dos browninguistas",
+        "label": "PERSON",
+        "start_offset": 94,
+        "end_offset": 131
+      }
+    ]
+  },
+  {
+    "doc_id": 99,
+    "doc_text": "Hoje em Inglaterra ter um iate é como entre nós montar carruagens , o primeiro dever social do rico ou do enriquecido , uma das formas mais triviais do conforto luxuoso .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Inglaterra",
+        "label": "GPE",
+        "start_offset": 8,
+        "end_offset": 18
+      }
+    ]
+  },
+  {
+    "doc_id": 100,
+    "doc_text": "Neste último caso , em lugar de bordejar gentilmente em redor das flores e das relvas da ilha de Wight , ou de ir mergulhar nessas prodigiosas paisagens marinhas do alto Norte da Escócia , vai dar a volta ao mundo , carregado de bíblias para os pequenos patagônicos e de champanhe e de amor para as lindas missionárias , vestidas de marinheiras .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "ilha de Wight",
+        "label": "GPE",
+        "start_offset": 89,
+        "end_offset": 102
+      },
+      {
+        "entity_id": 2,
+        "text": "alto Norte da Escócia",
+        "label": "GPE",
+        "start_offset": 165,
+        "end_offset": 186
+      },
+      {
+        "entity_id": 3,
+        "text": "os pequenos patagônicos",
+        "label": "PERSON",
+        "start_offset": 242,
+        "end_offset": 265
+      },
+      {
+        "entity_id": 4,
+        "text": "as lindas missionárias",
+        "label": "PERSON",
+        "start_offset": 296,
+        "end_offset": 318
+      }
+    ]
+  },
+  {
+    "doc_id": 101,
+    "doc_text": "A literatura de iate é vasta William Black , o autor das Asas Brancas , do Nascer do Sol , da Princesa de Thude , o seu romancista oficial : um paisagista maravilhoso , de resto , tendo na sua pena todo o vigor do pincel de um Jules Breton .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "William Black",
+        "label": "PERSON",
+        "start_offset": 29,
+        "end_offset": 42
+      }
+    ]
+  },
+  {
+    "doc_id": 102,
+    "doc_text": "Temos igualmente neste mês a shooting-season , a estação da caça ao tiro , que abre no primeiro de Setembro com uma solenidade tal , e no meio de um interesse público tão intenso , tão fremente que me dá sempre ideia do que 8 devia ter sido nas vésperas da Grande Revolução a abertura dos Estados Gerais .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Setembro",
+        "label": "DATE",
+        "start_offset": 99,
+        "end_offset": 107
+      }
+    ]
+  },
+  {
+    "doc_id": 103,
+    "doc_text": "É um pássaro , do tamanho da perdiz , que vive ( Deus o abençoe ) nos moors , ou descampados da Escócia ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Deus",
+        "label": "PERSON",
+        "start_offset": 49,
+        "end_offset": 53
+      },
+      {
+        "entity_id": 2,
+        "text": "Escócia",
+        "label": "GPE",
+        "start_offset": 96,
+        "end_offset": 103
+      }
+    ]
+  },
+  {
+    "doc_id": 104,
+    "doc_text": "Lord Beaconsfield , esse mestre do bom gosto , deu-nos o exemplo quando , tendo mencionado num dos seus livros o ortolan , esse outro delicioso pássaro , acrescentou que o peitinho gordo do ortolan é mais delicioso que o seio da mulher , o seu aroma mais perturbador que os lilases e o sabor da sua febra melhor que o sabor da verdade :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Lord Beaconsfield",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 17
+      }
+    ]
+  },
+  {
+    "doc_id": 105,
+    "doc_text": "Esta começa também em Setembro , quando a gente rica sai de Londres e deixa os seus palacetes , ou fechados , ou ao cuidado de um velho e sonolento guarda- portão .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Setembro",
+        "label": "DATE",
+        "start_offset": 22,
+        "end_offset": 30
+      },
+      {
+        "entity_id": 2,
+        "text": "a gente rica",
+        "label": "PERSON",
+        "start_offset": 40,
+        "end_offset": 52
+      },
+      {
+        "entity_id": 3,
+        "text": "Londres",
+        "label": "GPE",
+        "start_offset": 60,
+        "end_offset": 67
+      },
+      {
+        "entity_id": 4,
+        "text": "palacetes",
+        "label": "LOC",
+        "start_offset": 84,
+        "end_offset": 93
+      }
+    ]
+  },
+  {
+    "doc_id": 106,
+    "doc_text": "Os salteadores de Londres , corpo social tão bem organizado como a própria policia , procede então sistematicamente , por quadrilhas disciplinadas , usando os mais perfeitos meios científicos , ao arrombamento e ao saque dessas propriedades abarrotadas de coisas ricas ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Os salteadores",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 14
+      },
+      {
+        "entity_id": 2,
+        "text": "Londres",
+        "label": "GPE",
+        "start_offset": 18,
+        "end_offset": 25
+      },
+      {
+        "entity_id": 3,
+        "text": "policia",
+        "label": "ORG",
+        "start_offset": 75,
+        "end_offset": 82
+      }
+    ]
+  },
+  {
+    "doc_id": 107,
+    "doc_text": "Basta dizer que nesta estação não há talvez um bairro em Londres ( quase podia dizer uma rua ) , nem uma aldeia no resto do país , em que se não veja cada noite um sujeito , com um copo de água , dissertando sobre um assunto , diante de uma audiência compacta , atenta , interessada e que toma notas .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Londres",
+        "label": "GPE",
+        "start_offset": 57,
+        "end_offset": 64
+      },
+      {
+        "entity_id": 2,
+        "text": "aldeia no resto do país",
+        "label": "LOC",
+        "start_offset": 105,
+        "end_offset": 128
+      }
+    ]
+  },
+  {
+    "doc_id": 108,
+    "doc_text": "Os assuntos são tudo desde a ideia de Deus até à melhor maneira de fabricar graxa .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Deus",
+        "label": "PERSON",
+        "start_offset": 38,
+        "end_offset": 42
+      }
+    ]
+  },
+  {
+    "doc_id": 109,
+    "doc_text": "E os conferentes são todo o mundo desde o professor Huxley até um qualquer cavalheiro , o senhor Fulano de Tal , que sobe à plataforma a contar as suas impressões de viagem às ilhas Fiji , ou as aptidões curiosas que observou no seu cão ...",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "o professor Huxley",
+        "label": "PERSON",
+        "start_offset": 40,
+        "end_offset": 58
+      },
+      {
+        "entity_id": 2,
+        "text": "um qualquer cavalheiro",
+        "label": "PERSON",
+        "start_offset": 63,
+        "end_offset": 85
+      },
+      {
+        "entity_id": 3,
+        "text": "o senhor Fulano de Tal",
+        "label": "PERSON",
+        "start_offset": 88,
+        "end_offset": 110
+      },
+      {
+        "entity_id": 4,
+        "text": "ilhas Fiji",
+        "label": "GPE",
+        "start_offset": 176,
+        "end_offset": 186
+      }
+    ]
+  },
+  {
+    "doc_id": 110,
+    "doc_text": "Há ainda outras estações que basta enunciar : a hunting-season , a estação da caça à raposa ( isto é todo um mundo ) ; a cricket-season , a estação em que se joga o críquete e em que se vêem destes edificantes espetáculos : doze cavalheiros vindos do fundo da Austrália , outros doze partindo dos altos da Escócia , e encontrando-se em Londres a jogar ao desafio uma tremenda partida que dura três dias , na presença arrebatada de um povo em delírio !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Austrália",
+        "label": "GPE",
+        "start_offset": 260,
+        "end_offset": 269
+      },
+      {
+        "entity_id": 2,
+        "text": "Escócia",
+        "label": "GPE",
+        "start_offset": 306,
+        "end_offset": 313
+      },
+      {
+        "entity_id": 3,
+        "text": "Londres",
+        "label": "GPE",
+        "start_offset": 336,
+        "end_offset": 343
+      }
+    ]
+  },
+  {
+    "doc_id": 111,
+    "doc_text": "E o desporto favorito da alta burguesia culta , da magistratura , dos homens de sapiência , daquela 9 parte da velha aristocracia sobre que mais pesam as responsabilidades do Estado .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "alta burguesia culta",
+        "label": "PERSON",
+        "start_offset": 25,
+        "end_offset": 45
+      },
+      {
+        "entity_id": 2,
+        "text": "magistratura",
+        "label": "PERSON",
+        "start_offset": 51,
+        "end_offset": 63
+      },
+      {
+        "entity_id": 3,
+        "text": "homens de sapiência",
+        "label": "PERSON",
+        "start_offset": 70,
+        "end_offset": 89
+      },
+      {
+        "entity_id": 4,
+        "text": "Estado",
+        "label": "ORG",
+        "start_offset": 175,
+        "end_offset": 181
+      }
+    ]
+  },
+  {
+    "doc_id": 112,
+    "doc_text": "Muito contente fui naquela terra , mas , coitada de mim , que em breve espaço se mudou tudo aquilo que em longo tempo se buscou e para longo tempo se buscava .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "mim",
+        "label": "PERSON",
+        "start_offset": 52,
+        "end_offset": 55
+      }
+    ]
+  },
+  {
+    "doc_id": 113,
+    "doc_text": "Estando eu assi sou tão longe de toda a gente e de mim ainda mais longe , donde não vejo senão serras que se não mudam de um cabo , nunca , e doutra águas do mar que nunca estão quedas , onde cuidava eu já que esquecia a desaventura porque ela e depois eu , a todo poder que ambas podemos , não deixamos em mim nada em que pudesse achar lugar nova mágoa ; antes tudo havia muito tempo , como há , que povoado de tristezas , e com razão .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 8,
+        "end_offset": 10
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 200,
+        "end_offset": 202
+      },
+      {
+        "entity_id": 3,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 253,
+        "end_offset": 255
+      }
+    ]
+  },
+  {
+    "doc_id": 114,
+    "doc_text": "Mas tamanha é a razão por que são triste , que nunca me veio mal nenhum que eu já não andasse em busca dele .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 76,
+        "end_offset": 78
+      }
+    ]
+  },
+  {
+    "doc_id": 115,
+    "doc_text": "Daqui me veio a mim parecer que esta mudança em que me eu agora vejo , já a eu então começava a buscar , quando me esta terra onde me ela aconteceu , aprouve mais que outra venha para vir nela acabar os poucos dias de vida , que eu cuidei me sobejavam .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a mim",
+        "label": "PERSON",
+        "start_offset": 14,
+        "end_offset": 19
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 76,
+        "end_offset": 78
+      },
+      {
+        "entity_id": 3,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 229,
+        "end_offset": 231
+      }
+    ]
+  },
+  {
+    "doc_id": 116,
+    "doc_text": "Mas depois , cuidando comigo , disse eu que arrecear de não acabar de escrever o que vi , não era cousa para o deixar de fazer , pois não havia de escrever para ninguém senão para mim sou , ante quem cousas não acabadas não havia de ser novo : que , quando vi eu prazer acabado ou mal que tivesse fim ?",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 37,
+        "end_offset": 39
+      }
+    ]
+  },
+  {
+    "doc_id": 117,
+    "doc_text": "Pois Deus quis , assi minha vontade seja .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Deus",
+        "label": "PERSON",
+        "start_offset": 5,
+        "end_offset": 9
+      }
+    ]
+  },
+  {
+    "doc_id": 118,
+    "doc_text": "Isto , onde eu estivesse , me doeria ; porque assaz [ abastava ] nascer eu para minhas mágoas senão ainda para as doutrem .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 12,
+        "end_offset": 14
+      }
+    ]
+  },
+  {
+    "doc_id": 119,
+    "doc_text": "Os tristes o poder em ler , mas ai não os ouve mais , depois que nas mulheres ouve piedade .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Os tristes",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 10
+      }
+    ]
+  },
+  {
+    "doc_id": 120,
+    "doc_text": "Nas mulheres , sim , porque sempre nos homens ouve desamor .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Nas mulheres",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 12
+      },
+      {
+        "entity_id": 2,
+        "text": "nos homens",
+        "label": "PERSON",
+        "start_offset": 35,
+        "end_offset": 45
+      }
+    ]
+  },
+  {
+    "doc_id": 121,
+    "doc_text": "Mas para elas não o faço eu ; que pois que o seu mal é tamanho , que se não pode confortar com outro nenhum , é para as mais entristecer .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 25,
+        "end_offset": 27
+      }
+    ]
+  },
+  {
+    "doc_id": 122,
+    "doc_text": "Sem-razão seria querer eu que o lessem elas ; mas antes lhes peço muito que fujam dele e de toda as cousas de tristeza ; que ainda com isto poucos serão os dias que hão-de poder ser ledas , porque assi está ordenado pela desventura com que elas nascem .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 23,
+        "end_offset": 25
+      }
+    ]
+  },
+  {
+    "doc_id": 123,
+    "doc_text": "Para há só pessoa podia ele ser ; mas desta não soube eu mais parte , depois que suas desditas e minhas o levaram para longes terras e estranhas , onde bem sei eu que , vivo ou morto , o possui a terra sem prazer nenhum .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 54,
+        "end_offset": 56
+      },
+      {
+        "entity_id": 2,
+        "text": "longes terras e estranhas",
+        "label": "LOC",
+        "start_offset": 119,
+        "end_offset": 144
+      }
+    ]
+  },
+  {
+    "doc_id": 124,
+    "doc_text": "Meu amigo verdadeiro , quem me vos levou tão longe ?",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "amigo verdadeiro",
+        "label": "PERSON",
+        "start_offset": 4,
+        "end_offset": 20
+      }
+    ]
+  },
+  {
+    "doc_id": 125,
+    "doc_text": "Que vos comigo e eu convosco , sós , só íamos passar nossos nojos grandes , e tão pequenos para os de depois !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 17,
+        "end_offset": 19
+      }
+    ]
+  },
+  {
+    "doc_id": 126,
+    "doc_text": "Coitada de mim , que estou falando e não vejo ora eu que leva o vento as minhas palavras , en que me não pode ouvir a quem falo .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "mim",
+        "label": "PERSON",
+        "start_offset": 11,
+        "end_offset": 14
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 50,
+        "end_offset": 52
+      }
+    ]
+  },
+  {
+    "doc_id": 127,
+    "doc_text": "Bem sei que não era eu para isto .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 20,
+        "end_offset": 22
+      }
+    ]
+  },
+  {
+    "doc_id": 128,
+    "doc_text": "Das tristezas não se pode contar nada ordenadamente , porque desordenadamente acontecem elas , e também por outra parte não me dá nada não o leva ninguém , que eu não o faço senão para um só , ou para nenhum , pois dele , como disse , não sei parte , tanto há .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 160,
+        "end_offset": 162
+      }
+    ]
+  },
+  {
+    "doc_id": 129,
+    "doc_text": "Em que a donzela vai prosseguindo sua história",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a donzela",
+        "label": "PERSON",
+        "start_offset": 7,
+        "end_offset": 16
+      }
+    ]
+  },
+  {
+    "doc_id": 130,
+    "doc_text": "Neste monte mais alto de todos que eu vim buscar pela saudade diferente dos outros que nele achei , passava eu minha vida como só ia , ora em me ir pelos fundos destes vales que o singrem ao derredor , ora em me por do mais alto dele a olhar a terra como ia acabar ao mar , e depois o mar como se estendia logo após ela , para se ir acabar onde o ninguém visse .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "monte mais alto de todos",
+        "label": "LOC",
+        "start_offset": 6,
+        "end_offset": 30
+      },
+      {
+        "entity_id": 2,
+        "text": "vales",
+        "label": "LOC",
+        "start_offset": 168,
+        "end_offset": 173
+      },
+      {
+        "entity_id": 3,
+        "text": "o mar",
+        "label": "LOC",
+        "start_offset": 283,
+        "end_offset": 288
+      }
+    ]
+  },
+  {
+    "doc_id": 131,
+    "doc_text": "Mas quando vinha a noute , aceita a meus pensamentos , que via as aves buscar os pousos , as chamarem às outras , 3 parecendo que queria sossegar a terra mesma , então eu triste com os cuidados dobrados dos com que amanhecera , me recolhia para minha prove casa , onde só Deus me é boa testemunha de como as noites dormia .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 168,
+        "end_offset": 170
+      },
+      {
+        "entity_id": 2,
+        "text": "casa",
+        "label": "LOC",
+        "start_offset": 257,
+        "end_offset": 261
+      },
+      {
+        "entity_id": 3,
+        "text": "Deus",
+        "label": "PERSON",
+        "start_offset": 272,
+        "end_offset": 276
+      }
+    ]
+  },
+  {
+    "doc_id": 132,
+    "doc_text": "Assi passava eu o tempo , quando , a das passadas , pouco haveria , levantando-me eu , vi a manhã como se erguia formosa , estender-se graciosamente por entre os vales e deixar indo os altos ; que já o Sol , levantado até os peitos , vinha tomando posse nos outeiros , como quem se queria senhorear da terra .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 13,
+        "end_offset": 15
+      },
+      {
+        "entity_id": 2,
+        "text": "os vales",
+        "label": "LOC",
+        "start_offset": 159,
+        "end_offset": 167
+      }
+    ]
+  },
+  {
+    "doc_id": 133,
+    "doc_text": "Os pastores , tangendo as suas flautas e rodeados dos seus gados , começavam d'asomar já pelas semeadas .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Os pastores",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 11
+      }
+    ]
+  },
+  {
+    "doc_id": 134,
+    "doc_text": "E como os meus cuidados , para o que tinha a ventura já ordenado , me começassem d'entrar pela lembrança de algum tempo que foi , e que nunca fora , ensenhorearam-se assi de mim , que me não podia já sofrer a par da minha casa , e desejava ir-me por lugares só onde desabafasse em suspirar .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "minha casa",
+        "label": "LOC",
+        "start_offset": 216,
+        "end_offset": 226
+      }
+    ]
+  },
+  {
+    "doc_id": 135,
+    "doc_text": "E ainda bem não foi alto dia , quando eu ( parece que o senti ) determinei ir-me para o pé deste monte que de arvoredos grandes e verdes ervas e deleitosas sombras cheio lhe , [ por onde corre um ] pequeno ribeiro de água de todo ano , que nas noites caladas o rugido dele faz no mais alto deste monte um saudoso tom que muitas vezes me tolheu o sono a mim , onde eu vou muitas vezes deixar as minhas lágrimas , onde também muitas enfindas as torno a beber .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 38,
+        "end_offset": 40
+      },
+      {
+        "entity_id": 2,
+        "text": "monte",
+        "label": "LOC",
+        "start_offset": 97,
+        "end_offset": 102
+      },
+      {
+        "entity_id": 3,
+        "text": "pequeno ribeiro de água",
+        "label": "LOC",
+        "start_offset": 198,
+        "end_offset": 221
+      },
+      {
+        "entity_id": 4,
+        "text": "monte",
+        "label": "LOC",
+        "start_offset": 296,
+        "end_offset": 301
+      },
+      {
+        "entity_id": 5,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 364,
+        "end_offset": 366
+      }
+    ]
+  },
+  {
+    "doc_id": 136,
+    "doc_text": "Começava então de querer cair a calma e no caminho com a pressa que eu levava por fugir a ela , ou pela desaventura que me levava , três ou quatro vezes cai , mas eu ( que depois de triste cuidei que não tinha mais que temer ) não olhei nada por aquilo em que parece que Deus me queria avisar da mudança que depois havia de vir .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 68,
+        "end_offset": 70
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 163,
+        "end_offset": 165
+      },
+      {
+        "entity_id": 3,
+        "text": "Deus",
+        "label": "PERSON",
+        "start_offset": 271,
+        "end_offset": 275
+      }
+    ]
+  },
+  {
+    "doc_id": 137,
+    "doc_text": "Chegando à borda , olhei para onde via maiores sombras e pareceram-me as que estavam além do rio .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "rio",
+        "label": "LOC",
+        "start_offset": 93,
+        "end_offset": 96
+      }
+    ]
+  },
+  {
+    "doc_id": 138,
+    "doc_text": "Disse eu então entre mim que naquilo se enxergava que era mais desejado tudo o que com mais trabalho se podia haver , porque não se podia ir alem [ sem se ] passar a água que corria ali mais mansa e mais alta que noutra parte .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 6,
+        "end_offset": 8
+      }
+    ]
+  },
+  {
+    "doc_id": 139,
+    "doc_text": "Mas eu ( que sempre folguei de buscar meu dano ) passei além e fui-me assentar de sob a espessa sombra de um verde freixo que para baixo um pouco estava e algas das ramas estendia por cima da água que ali fazia tamalaves de corrente , e impedida de um penedo que no meio dela estava , que se partia para um e outro cabo , murmurando .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 4,
+        "end_offset": 6
+      }
+    ]
+  },
+  {
+    "doc_id": 140,
+    "doc_text": "Eu que os olhos levava ali postos , comecei a cuidar como nas cousas que não tinham entendimento havia também fazerem-se às outras nojo , e estava ali aprendendo tomar algum conforto no meu mal : que assi aquele penedo estava ali anojando aquela água que queria ir seu caminho , como as minhas desaventuras noutro tempo sorriam fazer a tudo o que mais queria , que agora já não quero nada .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Eu",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 2
+      }
+    ]
+  },
+  {
+    "doc_id": 141,
+    "doc_text": "E crescia-me daquilo um pesar ; porque a cabo do penedo tornava a água a juntar-se e ir seu caminho sem estrondo algum , mas antes parecia que corria ali mais depressa que pela outra parte , e dizia eu que seria aquilo por se apartar mais asinha daquele penedo , inimigo de seu curso natural , que , como por força , ali estava .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 199,
+        "end_offset": 201
+      }
+    ]
+  },
+  {
+    "doc_id": 142,
+    "doc_text": "Não tardou muito que , estando eu assi cuidando , sobre um verde ramo que por cima da água se estendia , se veio aposentar um rouxinol ; e começou tão docemente cantar que de todo me levou após se o meu sentido de ouvir .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 31,
+        "end_offset": 33
+      },
+      {
+        "entity_id": 2,
+        "text": "um rouxinol",
+        "label": "PERSON",
+        "start_offset": 123,
+        "end_offset": 134
+      }
+    ]
+  },
+  {
+    "doc_id": 143,
+    "doc_text": "A triste da avezinha que estando-se assi queixando , não sei como , caio morta sobre a água , e caindo por entre as ramas , muitas folhas caíram também com ela .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "A triste da avezinha",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 20
+      }
+    ]
+  },
+  {
+    "doc_id": 144,
+    "doc_text": "Quisera-a eu tomar , mas por a corrente que ali fazia grande , e por o mato que dali para baixo acerca do rio logo estava , prestemente se me alongou da vista .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 10,
+        "end_offset": 12
+      },
+      {
+        "entity_id": 2,
+        "text": "rio",
+        "label": "LOC",
+        "start_offset": 106,
+        "end_offset": 109
+      }
+    ]
+  },
+  {
+    "doc_id": 145,
+    "doc_text": "Certo que por cousa deste mundo , depois que eu perdi outra cousa , não me pareceu a mim que chorasse assi de vontade ; mas em parte este meu cuidado não foi em vão ; porque ainda que por a desaventura daquela avezinha fossem causadas minhas lágrimas , lá ao sair delas , foram juntas outras minhas lembranças tristes .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 45,
+        "end_offset": 47
+      },
+      {
+        "entity_id": 2,
+        "text": "avezinha",
+        "label": "PERSON",
+        "start_offset": 210,
+        "end_offset": 218
+      }
+    ]
+  },
+  {
+    "doc_id": 146,
+    "doc_text": "Cuidando que fosse outra cousa , tomou-me medo ; mas olhando para lá , vi que vinha a mulher , e pondo nela bem os olhos , vi que era de corpo alto , disposição boa , o rosto de senhora , dona do tempo antigo .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a mulher",
+        "label": "PERSON",
+        "start_offset": 84,
+        "end_offset": 92
+      }
+    ]
+  },
+  {
+    "doc_id": 147,
+    "doc_text": "Sendo junto de mi , que me viu , ajuntando as mãos à maneira de medo de mulher , um pouco ficou como que vira cousa desacostumada , e eu que também assi estava , não de medo , que a sua boa sombra logo não consentiu , mas da novidade daquilo que ainda ali não vira , havendo muito que por meu mal tinha continuado aquele lugar e toda aquela [ ribeira ] .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 134,
+        "end_offset": 136
+      }
+    ]
+  },
+  {
+    "doc_id": 148,
+    "doc_text": "Eu que um pouco tardava em é responder pela dúvida que tinha e em mim estava , que é diria ( parece-me que entendendo-me ela a mim ) .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Eu",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 2
+      }
+    ]
+  },
+  {
+    "doc_id": 149,
+    "doc_text": "< quote > Podeis dizer tudo < quote > ( me tornou ) < quote > que eu sou mulher como vos , e segundo sigo vossa presença , vos devo ainda ser muito conforme , porque me pareceis ser triste que os vossos olhos muito tem a vossa formosura desfeita , ao longe não se enxergava.",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 66,
+        "end_offset": 68
+      }
+    ]
+  },
+  {
+    "doc_id": 150,
+    "doc_text": "< quote > < quote > Pareceis vos logo , senhora , ao longe < quote > ( respondi eu ) < quote > o que sois ao perto , não vos saberia negar cousa em que de mi vos servireis , que os vossos trajes e tudo que em vos olho , é cheio de tristeza , cousa a que eu sou há muito tempo conforme , e porque posso mal encobrir o senhorio que [ eu mesma ] às minhas longas mágoas tenho dado sobre mi , não me quero rogar , mas antes vos deverá ainda de agradecer quererdes saber de mim o que quereis , para ser ao menos escutado meu mal alguma ora < quote > .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "senhora",
+        "label": "PERSON",
+        "start_offset": 40,
+        "end_offset": 47
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 254,
+        "end_offset": 256
+      }
+    ]
+  },
+  {
+    "doc_id": 151,
+    "doc_text": "Noutra terra nasci , noutra também de muita gente me criei , donde vim , fugindo para este despovoado de tudo , senão só das mágoas que eu trouxe comigo , a este vale por onde correm estas águas claras que vedes .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "vale",
+        "label": "LOC",
+        "start_offset": 162,
+        "end_offset": 166
+      }
+    ]
+  },
+  {
+    "doc_id": 152,
+    "doc_text": "A grande saudade deste vale e de toda a terra por aqui derredor me fez ousar vir assi , mulher formosa bem vedes que o não sou já ; e pois que não tenho armas para ofender , para me defender já , para que me seriam necessárias ?",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "vale",
+        "label": "LOC",
+        "start_offset": 23,
+        "end_offset": 27
+      }
+    ]
+  },
+  {
+    "doc_id": 153,
+    "doc_text": "Ante os meus olhos , sobre aquele ramo que a cobre , se veio por um rouxinol docemente cantando .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "um rouxinol",
+        "label": "PERSON",
+        "start_offset": 65,
+        "end_offset": 76
+      }
+    ]
+  },
+  {
+    "doc_id": 154,
+    "doc_text": "< quote > E isto , senhora , fazia eu quando vos aparecestes , e o faço as mais das vezes , porque sempre eu choro ou estou para chorar.",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "senhora",
+        "label": "PERSON",
+        "start_offset": 19,
+        "end_offset": 26
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 35,
+        "end_offset": 37
+      },
+      {
+        "entity_id": 3,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 106,
+        "end_offset": 108
+      }
+    ]
+  },
+  {
+    "doc_id": 155,
+    "doc_text": "< quote > Eu que tinha já respondido , detive-me um pouco cuidando como é perguntaria outro tanto dela , maiormente a causa que foi de suas lágrimas , quando não pode senão mui tarde dizer : < quote > filho < quote > .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Eu",
+        "label": "PERSON",
+        "start_offset": 10,
+        "end_offset": 12
+      }
+    ]
+  },
+  {
+    "doc_id": 156,
+    "doc_text": "Ela ( cuidando que por aventura o não queria dizer ) : < quote > Mas bem se vê nisso < quote > , me disse , < quote > senhora , que sois doutra parte e não há muito que estais nesta , pois dos desastres que sobre este ribeiro acontecem vos espantais ; que é há história muito falada nesta terra toda e por aqui derrador , muito há que aconteceu .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "senhora",
+        "label": "PERSON",
+        "start_offset": 118,
+        "end_offset": 125
+      },
+      {
+        "entity_id": 2,
+        "text": "ribeiro",
+        "label": "LOC",
+        "start_offset": 218,
+        "end_offset": 225
+      }
+    ]
+  },
+  {
+    "doc_id": 157,
+    "doc_text": "Lembra-me que era eu menina e ouvi-a já contar a meu pai , por história .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 18,
+        "end_offset": 20
+      },
+      {
+        "entity_id": 2,
+        "text": "meu pai",
+        "label": "PERSON",
+        "start_offset": 49,
+        "end_offset": 56
+      }
+    ]
+  },
+  {
+    "doc_id": 158,
+    "doc_text": "Agora ainda folgo de cuidar nela , pelos grandes acontecimentos de desaventuras que nela ouve , [ e ] ainda que nenhum mal alheio possa confortar o próprio de cada um , parte de ajuda para o sofrimento me é saber eu , que antigo é fazerem-se as cousas sem razão , e contra razão .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 213,
+        "end_offset": 215
+      }
+    ]
+  },
+  {
+    "doc_id": 159,
+    "doc_text": "< quote > O Sol < quote > ( lhe respondi ) < quote > vai alto e eu folgaria muito de a ouvir , pela ouvir a vos , e depois por saber como não busquei em balde esta terra para minhas tristezas , pois tanto há que se costumam nela .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 64,
+        "end_offset": 66
+      }
+    ]
+  },
+  {
+    "doc_id": 160,
+    "doc_text": "Outra [ cousa ] , senhora , vos quisera eu agora dantes perguntar , mas fique para depois , que para tudo haverá tempo , ainda que pois a história dizeis que é de tristezas não poderá durar tão pouco como o dia .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "senhora",
+        "label": "PERSON",
+        "start_offset": 18,
+        "end_offset": 25
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 40,
+        "end_offset": 42
+      }
+    ]
+  },
+  {
+    "doc_id": 161,
+    "doc_text": "< quote > Os dias são agora grandes < quote > ( me tornou ) < quote > e não poderem eles nunca ser tão pequenos , que vos eu a todo meu poder não faça a vontade neles .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 122,
+        "end_offset": 124
+      }
+    ]
+  },
+  {
+    "doc_id": 162,
+    "doc_text": "Assi sou eu pagada de vos .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 9,
+        "end_offset": 11
+      }
+    ]
+  },
+  {
+    "doc_id": 163,
+    "doc_text": "O que eu antes quisera , ou para depois , ou para sempre , que só de o eu querer é deve vir isto .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 6,
+        "end_offset": 8
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 71,
+        "end_offset": 73
+      }
+    ]
+  },
+  {
+    "doc_id": 164,
+    "doc_text": "Não tomeis daqui que não folgarei de ouvir a história , porque isso pudera ser se não fora de tristeza , para que eu vou já agora achando o tempo curto , tanto folgo com ela .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 114,
+        "end_offset": 116
+      }
+    ]
+  },
+  {
+    "doc_id": 165,
+    "doc_text": "Por isso contai-a , senhora , contai- a , pois é triste , gastaremos o tempo naquilo para que no-lo deram , a vos e a mi.",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "senhora",
+        "label": "PERSON",
+        "start_offset": 20,
+        "end_offset": 27
+      }
+    ]
+  },
+  {
+    "doc_id": 166,
+    "doc_text": "Da conta que a dona da donzela de sua vinda àquela terra .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a dona da donzela",
+        "label": "PERSON",
+        "start_offset": 13,
+        "end_offset": 30
+      }
+    ]
+  },
+  {
+    "doc_id": 167,
+    "doc_text": "Por isso não vos parecia sem causa triste de longe , e triste de perto , que assi o sou eu , se o soubésseis ainda muito mais vo-lo pareceria , do que cuido que parecerei na presença ; porque a longa dor em que há já muito tempo que eu duro , tem o coitado deste meu corpo tão acostumado a sofrê-la , que já agora vive nela .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 88,
+        "end_offset": 90
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 233,
+        "end_offset": 235
+      }
+    ]
+  },
+  {
+    "doc_id": 168,
+    "doc_text": "Este é um dos queixumes grandes que eu tenho do corpo : que [ não ] há cousa para que ele por longo costume não seja .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 36,
+        "end_offset": 38
+      }
+    ]
+  },
+  {
+    "doc_id": 169,
+    "doc_text": "E assi há já muitos anos que eu não vivo para mi , e que vim para estes ermos , fugindo da gente , para quem só anoiteceu e amanheceu .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 29,
+        "end_offset": 31
+      }
+    ]
+  },
+  {
+    "doc_id": 170,
+    "doc_text": "Quando vos eu da primeira vi , o apartamento de toda a gente que em esta terra há muito , e o muito também que há que eu não vi nele cousa com que falasse , me moveu a alteração .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 11,
+        "end_offset": 13
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 118,
+        "end_offset": 120
+      }
+    ]
+  },
+  {
+    "doc_id": 171,
+    "doc_text": "Nas mágoas que as lágrimas tem feito no vosso rosto ( que para esses vossos parece que não foi dado ) , entendo eu quão dada deveis de ser aos cuidados , que não soem elas fazerem-se debalde .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 112,
+        "end_offset": 114
+      }
+    ]
+  },
+  {
+    "doc_id": 172,
+    "doc_text": "Mas pois vos , senhora , assi fostes servida , eu sou contente , que por outra parte folgo pela vossa , que pois não pudestes escusar desaventuras , menos é virdes ter mal , que folgueis em encoberto .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "senhora",
+        "label": "PERSON",
+        "start_offset": 15,
+        "end_offset": 22
+      },
+      {
+        "entity_id": 2,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 47,
+        "end_offset": 49
+      }
+    ]
+  },
+  {
+    "doc_id": 173,
+    "doc_text": "Isto é assaz para as tristes das mulheres , que não temos remédios para o mal , que os homens tem .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "as tristes das mulheres",
+        "label": "PERSON",
+        "start_offset": 18,
+        "end_offset": 41
+      },
+      {
+        "entity_id": 2,
+        "text": "os homens",
+        "label": "PERSON",
+        "start_offset": 84,
+        "end_offset": 93
+      }
+    ]
+  },
+  {
+    "doc_id": 174,
+    "doc_text": "Só as mulheres são tristes : que as tristezas , quando viram que os homens andavam de um cabo para outro , e como as mais das cousas com as continuas mudanças hora se espalham hora se perdem , e as muitas ocupações é tolhiam o mais do tempo , tornaram-se às coitadas das mulheres , ou porque aborreceram as mudanças , ou porque elas não tinham para onde lhes fugir .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "as mulheres",
+        "label": "PERSON",
+        "start_offset": 3,
+        "end_offset": 14
+      },
+      {
+        "entity_id": 2,
+        "text": "os homens",
+        "label": "PERSON",
+        "start_offset": 65,
+        "end_offset": 74
+      }
+    ]
+  },
+  {
+    "doc_id": 175,
+    "doc_text": "Os homens cuidam outra cousa ( mas o que das mulheres não cuidam eles ) , outra cousa longamente acostumaram :",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Os homens",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 9
+      }
+    ]
+  },
+  {
+    "doc_id": 176,
+    "doc_text": "E ela sentindo-o com quanto o eu encobri , estendendo a sua direita mão e tomando-me a minha com dissimulação suspeitosa , tornou a falar , como para mi dizendo : < quote > Quando eu era da vossa idade , estava em casa de meu pai .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "meu pai",
+        "label": "PERSON",
+        "start_offset": 222,
+        "end_offset": 229
+      }
+    ]
+  },
+  {
+    "doc_id": 177,
+    "doc_text": "Nos longos 7 serões das espantosas noites do inverno entre outras mulheres de casa , delas fiando e delas debando , muitas vezes , para enganarmos o trabalho , ordenávamos que alga de nos contasse histórias que não deixasse parecer o serão longo .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "inverno",
+        "label": "DATE",
+        "start_offset": 45,
+        "end_offset": 52
+      },
+      {
+        "entity_id": 2,
+        "text": "outras mulheres de casa",
+        "label": "PERSON",
+        "start_offset": 59,
+        "end_offset": 82
+      }
+    ]
+  },
+  {
+    "doc_id": 178,
+    "doc_text": "E há mulher de casa já velha que vira muito e ouvira muitas cousas , por mais anseiam , dizia sempre que para ela só pertencia aquele ofício .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "mulher de casa",
+        "label": "PERSON",
+        "start_offset": 5,
+        "end_offset": 19
+      }
+    ]
+  },
+  {
+    "doc_id": 179,
+    "doc_text": "E verdadeiramente , as afrontas e grandes desaventuras que ela contava a que se eles punham pelas donzelas , me fazia haver do deles , e cuidava eu que um cavaleiro apostamente armado sobre seu formoso cavalo pela ribeira de um rio deste gracioso campo passando , não podia ir tão triste como há delicada donzela , em alto aposento , acostada ao seu estrado , entre paredes , só , podia estar , vendo-se d'altos muros cercada , e de tantas guardas feitas para cousa de tão pequena força .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "donzelas",
+        "label": "PERSON",
+        "start_offset": 98,
+        "end_offset": 106
+      },
+      {
+        "entity_id": 2,
+        "text": "cavaleiro",
+        "label": "PERSON",
+        "start_offset": 155,
+        "end_offset": 164
+      },
+      {
+        "entity_id": 3,
+        "text": "delicada donzela",
+        "label": "PERSON",
+        "start_offset": 296,
+        "end_offset": 312
+      }
+    ]
+  },
+  {
+    "doc_id": 180,
+    "doc_text": "Mais maneira tem os cavaleiros para se mostrarem mais tristes do que são , e menos maneira tem as donzelas para se mostrarem mais tristes do que parecem aos homens .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "os cavaleiros",
+        "label": "PERSON",
+        "start_offset": 17,
+        "end_offset": 30
+      },
+      {
+        "entity_id": 2,
+        "text": "as donzelas",
+        "label": "PERSON",
+        "start_offset": 95,
+        "end_offset": 106
+      }
+    ]
+  },
+  {
+    "doc_id": 181,
+    "doc_text": "Para as almas , não sei se diga demasiadamente positivas , se demasiadamente grosseiras , o celibato do sacerdócio não passa de uma condição , de uma fórmula social aplicada a certa classe de indivíduos cuja existência ela modifica vantajosamente por um lado e desfavoravelmente por outro .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "as almas",
+        "label": "PERSON",
+        "start_offset": 5,
+        "end_offset": 13
+      }
+    ]
+  },
+  {
+    "doc_id": 182,
+    "doc_text": "A filosofia do celibato para os espíritos vulgares acaba aqui .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "os espíritos vulgares",
+        "label": "PERSON",
+        "start_offset": 29,
+        "end_offset": 50
+      }
+    ]
+  },
+  {
+    "doc_id": 183,
+    "doc_text": "Aos olhos dos que avaliam as coisas e os homens só pela sua utilidade social , essa espécie de insolação doméstica do sacerdote , essa indireta abjuração dos afetos mais puros e santos , os da família , é condenada por uns como contrária ao interesse das nações , como danosa em moral e em política , e defendida por outros como útil e moral .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "os homens",
+        "label": "PERSON",
+        "start_offset": 38,
+        "end_offset": 47
+      }
+    ]
+  },
+  {
+    "doc_id": 184,
+    "doc_text": "Deus me livre de debater matéria tantas vezes disputadas , tantas vezes exaurida pelos que sabem a ciência do mundo e pelos que sabem a ciência do céu !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Deus",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 4
+      },
+      {
+        "entity_id": 2,
+        "text": "do céu",
+        "label": "LOC",
+        "start_offset": 144,
+        "end_offset": 150
+      }
+    ]
+  },
+  {
+    "doc_id": 185,
+    "doc_text": "Eu , por minha parte , fraco argumentador , só tenho pensado no celibato à luz do sentimento e sob a influência da impressão singular que desde verdes anos fez em mim a idéia da irremediável solidão da alma a que a igreja condenou os seus ministros , espécie de amputação espiritual , em que para o sacerdote morre a esperança de completar a sua existência na terra .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Eu",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 2
+      },
+      {
+        "entity_id": 2,
+        "text": "a igreja",
+        "label": "ORG",
+        "start_offset": 213,
+        "end_offset": 221
+      },
+      {
+        "entity_id": 3,
+        "text": "o sacerdote",
+        "label": "PERSON",
+        "start_offset": 297,
+        "end_offset": 308
+      },
+      {
+        "entity_id": 4,
+        "text": "na terra",
+        "label": "LOC",
+        "start_offset": 357,
+        "end_offset": 365
+      }
+    ]
+  },
+  {
+    "doc_id": 186,
+    "doc_text": "Por que não seria a mulher o intermédio entre o céu e a terra ?",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "a mulher",
+        "label": "PERSON",
+        "start_offset": 18,
+        "end_offset": 26
+      },
+      {
+        "entity_id": 2,
+        "text": "o céu",
+        "label": "LOC",
+        "start_offset": 46,
+        "end_offset": 51
+      },
+      {
+        "entity_id": 3,
+        "text": "a terra",
+        "label": "LOC",
+        "start_offset": 54,
+        "end_offset": 61
+      }
+    ]
+  },
+  {
+    "doc_id": 187,
+    "doc_text": "Mas , se isto assim é , ao sacerdote não foi dado compreendê-lo ; não lhe foi dado julgá-lo pelos mil fatos que no-lo têm dito a nós os que não juramos junto do altar repelir metade da nossa alma , quando a Providência no-la fizesse encontrar na vida .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "ao sacerdote",
+        "label": "PERSON",
+        "start_offset": 24,
+        "end_offset": 36
+      },
+      {
+        "entity_id": 2,
+        "text": "a Providência",
+        "label": "ORG",
+        "start_offset": 205,
+        "end_offset": 218
+      }
+    ]
+  },
+  {
+    "doc_id": 188,
+    "doc_text": "Ao sacerdote cumpre aceitar esta por verdadeiro desterro : para ele o mundo deve passar desconsolado e triste , como se nos apresenta ao despovoarmo-lo daquelas por quem e para quem vivemos .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Ao sacerdote",
+        "label": "PERSON",
+        "start_offset": 0,
+        "end_offset": 12
+      }
+    ]
+  },
+  {
+    "doc_id": 189,
+    "doc_text": "A história das agonias íntimas geradas pela luta desta situação excepcional do clero com as tendências naturais do homem seria bem dolorosa e variada , se as fases do coração tivessem os seus anais como os têm as gerações e os povos .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "clero",
+        "label": "PERSON",
+        "start_offset": 79,
+        "end_offset": 84
+      }
+    ]
+  },
+  {
+    "doc_id": 190,
+    "doc_text": "Essa crônica de amarguras procurei-a já pelos mosteiros quando eles desabavam no meio das nossas transformações políticas .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "mosteiros",
+        "label": "LOC",
+        "start_offset": 46,
+        "end_offset": 55
+      }
+    ]
+  },
+  {
+    "doc_id": 191,
+    "doc_text": "Debaixo das lájeas que cobriam os sepulcros claustrais havia , por certo , muitos que a sabiam ; mas as sepulturas dos monges achei-as mudas .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "dos monges",
+        "label": "PERSON",
+        "start_offset": 115,
+        "end_offset": 125
+      }
+    ]
+  },
+  {
+    "doc_id": 192,
+    "doc_text": "Alguns fragmentos avulsos que nas minhas indagações encontrei eram apenas frases soltas e obscuras da história que eu buscava debalde ; debalde , porque à pobre vítima , quer voluntária , quer forçada ao sacrifício , não era lícito o gemer , nem dizer aos vindoruros : < quote > Sabei quanto eu padeci !",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "eu",
+        "label": "PERSON",
+        "start_offset": 115,
+        "end_offset": 117
+      }
+    ]
+  },
+  {
+    "doc_id": 193,
+    "doc_text": "Desde o palácio até a taberna e o prostíbulo , desde o mais esplêndido viver até o vegetar do vulgacho mais rude , todos os lugares e todas as condições têm tido o seu romancista .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "o palácio",
+        "label": "LOC",
+        "start_offset": 6,
+        "end_offset": 15
+      },
+      {
+        "entity_id": 2,
+        "text": "a taberna",
+        "label": "LOC",
+        "start_offset": 20,
+        "end_offset": 29
+      },
+      {
+        "entity_id": 3,
+        "text": "o prostíbulo",
+        "label": "LOC",
+        "start_offset": 32,
+        "end_offset": 44
+      }
+    ]
+  },
+  {
+    "doc_id": 194,
+    "doc_text": "Deixai que o mais obscuro de todos seja o do clero .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "do clero",
+        "label": "PERSON",
+        "start_offset": 42,
+        "end_offset": 50
+      }
+    ]
+  },
+  {
+    "doc_id": 195,
+    "doc_text": "O Monasticon é uma intuição quase profética do passado , às vezes intuição mais dificultosa que a do futuro .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "O Monasticon",
+        "label": "ORG",
+        "start_offset": 0,
+        "end_offset": 12
+      }
+    ]
+  },
+  {
+    "doc_id": 196,
+    "doc_text": "Por isso na minha concepção complexa , cujos limites não sei de antemão assinalar , dei cabida à crônica-poema , lenda ou o que quer que seja do presbítero godo : dei-lha , também , porque o pensamento dela foi despertado pela narrativa de certo manuscrito gótico , afumado e gasto do roçar dos séculos , que outrora pertenceu a um antigo mosteiro do Minho .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "mosteiro do Minho",
+        "label": "LOC",
+        "start_offset": 339,
+        "end_offset": 356
+      }
+    ]
+  },
+  {
+    "doc_id": 197,
+    "doc_text": "O Monge de Cister , que deve seguir-se a Eurico , teve , proximamente , a mesma origem .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Monge de Cister",
+        "label": "PERSON",
+        "start_offset": 2,
+        "end_offset": 17
+      },
+      {
+        "entity_id": 2,
+        "text": "Eurico",
+        "label": "PERSON",
+        "start_offset": 41,
+        "end_offset": 47
+      }
+    ]
+  },
+  {
+    "doc_id": 198,
+    "doc_text": "Ajuda - novembro de 1843 .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "novembro de 1843",
+        "label": "DATE",
+        "start_offset": 8,
+        "end_offset": 24
+      }
+    ]
+  },
+  {
+    "doc_id": 199,
+    "doc_text": "A raça dos visigodos , conquistadora das Espanhas , subjugara toda a Península havia mais de um século .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "Espanhas",
+        "label": "LOC",
+        "start_offset": 41,
+        "end_offset": 49
+      },
+      {
+        "entity_id": 2,
+        "text": "Península",
+        "label": "LOC",
+        "start_offset": 69,
+        "end_offset": 78
+      }
+    ]
+  },
+  {
+    "doc_id": 200,
+    "doc_text": "Nenhuma das tribos germânicas que , dividindo entre si as províncias do império dos césares , tinham tentado vestir sua bárbara nudez com os trajos despedaçados , mas esplêndidos , da civilização romana soubera como os godos ajuntar esses fragmentos de púrpura e ouro , para se compor a exemplo de povo civilizado .",
+    "entities": [
+      {
+        "entity_id": 1,
+        "text": "tribos germânicas",
+        "label": "PERSON",
+        "start_offset": 12,
+        "end_offset": 29
+      },
+      {
+        "entity_id": 2,
+        "text": "províncias do império dos césares",
+        "label": "LOC",
+        "start_offset": 58,
+        "end_offset": 91
+      },
+      {
+        "entity_id": 3,
+        "text": "civilização romana",
+        "label": "ORG",
+        "start_offset": 184,
+        "end_offset": 202
+      }
+    ]
+  }
+]
